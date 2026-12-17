@@ -1,0 +1,48 @@
+uniform
+    slices    max_change_dB    max_change_deg    max_original_150_abs_diff
+    ______    _____________    ______________    _________________________
+
+     150            0                0                  4.3623e-13        
+
+Case001 three-layer transfer max abs change 4.83053224e-12
+three
+    slices    max_change_dB    max_change_deg    max_original_150_abs_diff
+    ______    _____________    ______________    _________________________
+
+     150            0                0                  2.4416e-12        
+
+ten
+    slices    max_change_dB    max_change_deg    max_original_150_abs_diff
+    ______    _____________    ______________    _________________________
+
+     150            0                0                  8.5144e-13        
+
+continuous
+    slices    max_change_dB    max_change_deg    max_original_150_abs_diff
+    ______    _____________    ______________    _________________________
+
+      150               0                 0             4.4626e-13        
+      600       0.0082729          0.045736             4.4626e-13        
+     1200      0.00040719         0.0022651             4.4626e-13        
+     2400      0.00010171        0.00056597             4.4626e-13        
+     4800      2.5421e-05        0.00014147             4.4626e-13        
+
+example_variable_nu
+    slices    max_change_dB    max_change_deg    max_original_150_abs_diff
+    ______    _____________    ______________    _________________________
+
+      150               0                 0                 NaN           
+      600       0.0012999          0.008015                 NaN           
+     1200      6.4935e-05        0.00040034                 NaN           
+     2400      1.6233e-05        0.00010008                 NaN           
+     4800      4.0582e-06         2.502e-05                 NaN           
+
+            model             mean_Ne        min_Ne        max_Ne      max_150_vs_ref_dB    max_150_vs_ref_deg     last_dB       last_deg 
+    _____________________    __________    __________    __________    _________________    __________________    __________    __________
+
+    "uniform"                  1.11e+19      1.11e+19      1.11e+19                0            3.9032e-15                 0             0
+    "three"                    1.11e+19         3e+17         3e+19                0            4.3344e-15                 0             0
+    "ten"                      1.11e+19    4.9205e+17    2.7467e+19                0            3.7355e-15                 0             0
+    "continuous"               1.11e+19    3.0168e+17    2.9827e+19        0.0088072              0.048709        2.5421e-05    0.00014147
+    "example_variable_nu"    1.0499e+19    3.7261e+17         2e+19        0.0013851             0.0085404        4.0582e-06     2.502e-05
+

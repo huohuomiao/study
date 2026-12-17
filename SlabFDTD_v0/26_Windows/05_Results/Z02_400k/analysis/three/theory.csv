@@ -1,0 +1,4 @@
+model,steps,slices,max_change_dB,max_change_deg,max_original_150_abs_diff
+three,100000,150,0,0,2.44155642784715e-12
+three,200000,150,0,0,2.44155642784715e-12
+three,400000,150,0,0,2.44155642784715e-12

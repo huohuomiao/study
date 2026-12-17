@@ -1,0 +1,79 @@
+compare_layers.m 0
+layer_theory.m 0
+read_profile.m 0
+read_scene.m 0
+time_case.m 0
+time_figures.m 0
+time_metrics.m 0
+time_windows.m 0
+transmission_fuction_test.m 0
+vacuum: grid, material and all 40+2 channels at the first 100000 steps match the old record byte-for-byte.
+Analyzing uniform at 100000 / 200000 / 400000 steps
+uniform: grid, material and all 40+2 channels at the first 100000 steps match the old record byte-for-byte.
+      model      comparison    steps    bins    RMSE_dB     RMSE_deg
+    _________    __________    _____    ____    ________    ________
+
+    "uniform"     "D2-TM"      1e+05     52      0.26715     0.8077 
+    "uniform"     "D2-TM"      2e+05     52      0.12833     0.7193 
+    "uniform"     "D2-TM"      4e+05     52      0.11506    0.71882 
+    "uniform"     "D3-TM"      1e+05     52      0.27192    0.89967 
+    "uniform"     "D3-TM"      2e+05     52      0.14778    0.77043 
+    "uniform"     "D3-TM"      4e+05     52      0.13736    0.76222 
+    "uniform"     "D3-D2"      1e+05     52     0.063834     0.4066 
+    "uniform"     "D3-D2"      2e+05     52     0.063911     0.4048 
+    "uniform"     "D3-D2"      4e+05     52     0.063757    0.40472 
+
+Analyzing three at 100000 / 200000 / 400000 steps
+three: grid, material and all 40+2 channels at the first 100000 steps match the old record byte-for-byte.
+     model     comparison    steps    bins    RMSE_dB     RMSE_deg
+    _______    __________    _____    ____    ________    ________
+
+    "three"     "D2-TM"      1e+05     52     0.082795     0.4464 
+    "three"     "D2-TM"      2e+05     52     0.069224    0.43539 
+    "three"     "D2-TM"      4e+05     52     0.069017    0.43561 
+    "three"     "D3-TM"      1e+05     52      0.14594    0.76744 
+    "three"     "D3-TM"      2e+05     52       0.1401    0.76425 
+    "three"     "D3-TM"      4e+05     52      0.14011    0.76435 
+    "three"     "D3-D2"      1e+05     52      0.11615    0.72949 
+    "three"     "D3-D2"      2e+05     52      0.11619    0.72727 
+    "three"     "D3-D2"      4e+05     52      0.11626    0.72721 
+
+Analyzing ten at 100000 / 200000 / 400000 steps
+ten: grid, material and all 40+2 channels at the first 100000 steps match the old record byte-for-byte.
+    model    comparison    steps    bins    RMSE_dB     RMSE_deg
+    _____    __________    _____    ____    ________    ________
+
+    "ten"     "D2-TM"      1e+05     52      0.23266     1.5364 
+    "ten"     "D2-TM"      2e+05     52     0.074096    0.58071 
+    "ten"     "D2-TM"      4e+05     52     0.072987    0.57824 
+    "ten"     "D3-TM"      1e+05     52      0.27773     1.6902 
+    "ten"     "D3-TM"      2e+05     52      0.15353    0.88435 
+    "ten"     "D3-TM"      4e+05     52      0.15344    0.87968 
+    "ten"     "D3-D2"      1e+05     52      0.14677    0.89114 
+    "ten"     "D3-D2"      2e+05     52      0.13689    0.85547 
+    "ten"     "D3-D2"      4e+05     52      0.13667    0.85507 
+
+Analyzing continuous at 100000 / 200000 / 400000 steps
+continuous: grid, material and all 40+2 channels at the first 100000 steps match the old record byte-for-byte.
+       model        comparison    steps    bins    RMSE_dB     RMSE_deg
+    ____________    __________    _____    ____    ________    ________
+
+    "continuous"     "D2-TM"      1e+05     52      0.10547     0.3568 
+    "continuous"     "D2-TM"      2e+05     52     0.049145    0.31508 
+    "continuous"     "D2-TM"      4e+05     52     0.047289    0.31465 
+    "continuous"     "D3-TM"      1e+05     52       0.1944     1.0755 
+    "continuous"     "D3-TM"      2e+05     52      0.17165     1.0705 
+    "continuous"     "D3-TM"      4e+05     52      0.17122     1.0692 
+    "continuous"     "D3-D2"      1e+05     52      0.13275    0.81474 
+    "continuous"     "D3-D2"      2e+05     52      0.13245    0.82153 
+    "continuous"     "D3-D2"      4e+05     52      0.13243    0.82155 
+
+PASS Z02_400k  D:\work3\26时间收敛验证\05_Results\Z02_400k\analysis
+       model        max_native_delta    max_50MHz_delta
+    ____________    ________________    _______________
+
+    "uniform"          2.8422e-14         4.9738e-14   
+    "three"            2.8422e-14         4.9738e-14   
+    "ten"              2.8422e-14         4.9738e-14   
+    "continuous"       2.8422e-14         4.9738e-14   
+

@@ -1,0 +1,116 @@
+SLAB_V2 scene=vacuum steps=100000 segments=3 max_cell_Ne=0
+CUDA context initialized GPU memory: used 1077.50 MiB, free 7114.00 MiB, total 8191.50 MiB
+UPML coefficients initialized.
+2-D plasma k=171:321, cell-averaged Z table, vacuum=1
+2D/3D plasma z alignment: 2D [171,321] + Z0=-79 -> 3D [92,242]
+ex UPML=2797344 plasma=0
+ey UPML=2797344 plasma=0
+ez UPML=2797344 plasma=0
+hx UPML=3012552 plasma=0
+hy UPML=3012552 plasma=0
+hz UPML=3012552 plasma=0
+Before stepping GPU memory: used 4785.50 MiB, free 3406.00 MiB, total 8191.50 MiB
+READY tmax=100000
+Time step 100/100000 elapsed_s=2.40864
+Time step 1000/100000 elapsed_s=24.0174
+Time step 2000/100000 elapsed_s=48.0035
+Time step 3000/100000 elapsed_s=71.9888
+Time step 4000/100000 elapsed_s=95.9962
+Time step 5000/100000 elapsed_s=120.043
+Time step 6000/100000 elapsed_s=144.077
+Time step 7000/100000 elapsed_s=168.108
+Time step 8000/100000 elapsed_s=192.138
+Time step 9000/100000 elapsed_s=216.174
+Time step 10000/100000 elapsed_s=240.217
+Time step 11000/100000 elapsed_s=264.263
+Time step 12000/100000 elapsed_s=288.305
+Time step 13000/100000 elapsed_s=312.341
+Time step 14000/100000 elapsed_s=336.373
+Time step 15000/100000 elapsed_s=360.402
+Time step 16000/100000 elapsed_s=384.425
+Time step 17000/100000 elapsed_s=408.502
+Time step 18000/100000 elapsed_s=432.53
+Time step 19000/100000 elapsed_s=456.563
+Time step 20000/100000 elapsed_s=480.602
+Time step 21000/100000 elapsed_s=504.625
+Time step 22000/100000 elapsed_s=528.661
+Time step 23000/100000 elapsed_s=552.7
+Time step 24000/100000 elapsed_s=576.728
+Time step 25000/100000 elapsed_s=600.777
+Time step 26000/100000 elapsed_s=624.809
+Time step 27000/100000 elapsed_s=648.845
+Time step 28000/100000 elapsed_s=672.876
+Time step 29000/100000 elapsed_s=696.914
+Time step 30000/100000 elapsed_s=720.939
+Time step 31000/100000 elapsed_s=744.975
+Time step 32000/100000 elapsed_s=769.009
+Time step 33000/100000 elapsed_s=793.036
+Time step 34000/100000 elapsed_s=817.067
+Time step 35000/100000 elapsed_s=841.095
+Time step 36000/100000 elapsed_s=865.122
+Time step 37000/100000 elapsed_s=889.157
+Time step 38000/100000 elapsed_s=913.193
+Time step 39000/100000 elapsed_s=937.227
+Time step 40000/100000 elapsed_s=961.26
+Time step 41000/100000 elapsed_s=985.292
+Time step 42000/100000 elapsed_s=1009.33
+Time step 43000/100000 elapsed_s=1033.36
+Time step 44000/100000 elapsed_s=1057.4
+Time step 45000/100000 elapsed_s=1081.43
+Time step 46000/100000 elapsed_s=1105.46
+Time step 47000/100000 elapsed_s=1129.49
+Time step 48000/100000 elapsed_s=1153.52
+Time step 49000/100000 elapsed_s=1177.55
+Time step 50000/100000 elapsed_s=1201.58
+Time step 51000/100000 elapsed_s=1225.61
+Time step 52000/100000 elapsed_s=1249.64
+Time step 53000/100000 elapsed_s=1273.67
+Time step 54000/100000 elapsed_s=1297.7
+Time step 55000/100000 elapsed_s=1321.73
+Time step 56000/100000 elapsed_s=1345.76
+Time step 57000/100000 elapsed_s=1369.79
+Time step 58000/100000 elapsed_s=1393.81
+Time step 59000/100000 elapsed_s=1417.84
+Time step 60000/100000 elapsed_s=1441.88
+Time step 61000/100000 elapsed_s=1465.91
+Time step 62000/100000 elapsed_s=1489.94
+Time step 63000/100000 elapsed_s=1513.97
+Time step 64000/100000 elapsed_s=1537.99
+Time step 65000/100000 elapsed_s=1562.03
+Time step 66000/100000 elapsed_s=1586.06
+Time step 67000/100000 elapsed_s=1610.09
+Time step 68000/100000 elapsed_s=1634.11
+Time step 69000/100000 elapsed_s=1658.15
+Time step 70000/100000 elapsed_s=1682.18
+Time step 71000/100000 elapsed_s=1706.21
+Time step 72000/100000 elapsed_s=1730.23
+Time step 73000/100000 elapsed_s=1754.26
+Time step 74000/100000 elapsed_s=1778.3
+Time step 75000/100000 elapsed_s=1802.33
+Time step 76000/100000 elapsed_s=1826.36
+Time step 77000/100000 elapsed_s=1850.39
+Time step 78000/100000 elapsed_s=1874.42
+Time step 79000/100000 elapsed_s=1898.45
+Time step 80000/100000 elapsed_s=1922.48
+Time step 81000/100000 elapsed_s=1946.51
+Time step 82000/100000 elapsed_s=1970.54
+Time step 83000/100000 elapsed_s=1994.57
+Time step 84000/100000 elapsed_s=2018.61
+Time step 85000/100000 elapsed_s=2042.64
+Time step 86000/100000 elapsed_s=2066.67
+Time step 87000/100000 elapsed_s=2090.7
+Time step 88000/100000 elapsed_s=2114.73
+Time step 89000/100000 elapsed_s=2138.76
+Time step 90000/100000 elapsed_s=2162.79
+Time step 91000/100000 elapsed_s=2186.81
+Time step 92000/100000 elapsed_s=2210.84
+Time step 93000/100000 elapsed_s=2234.87
+Time step 94000/100000 elapsed_s=2258.9
+Time step 95000/100000 elapsed_s=2282.93
+Time step 96000/100000 elapsed_s=2306.96
+Time step 97000/100000 elapsed_s=2330.99
+Time step 98000/100000 elapsed_s=2355.02
+Time step 99000/100000 elapsed_s=2379.05
+Time step 100000/100000 elapsed_s=2403.08
+After stepping GPU memory: used 4785.50 MiB, free 3406.00 MiB, total 8191.50 MiB
+Wall time: 2406.575272 s

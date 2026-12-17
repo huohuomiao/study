@@ -1,0 +1,317 @@
+[
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/sources/build.ps1",
+    "file": "01_CUDA/build.ps1",
+    "sha256": "241bd52740c5205085f03d3e57ee2517d41fec42d390b8da4e3fad2189aed613"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/sources/continuous.csv",
+    "file": "03_Models/continuous.csv",
+    "sha256": "06d72a6d4e8ae95866a006371863b0bbc02c93a25a3c2f85d77f3766c3747479"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/sources/CudaRuntime1.vcxproj",
+    "file": "01_CUDA/CudaRuntime1.vcxproj",
+    "sha256": "20c0f02b64f03c25864eb5588d61010dfb83433e082ff8363ee28d08b9ff1bf7"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/sources/func_set.cuh",
+    "file": "01_CUDA/func_set.cuh",
+    "sha256": "f68ea126864ffb62b84365847c3ea934453f567ee0a2be6411044bdecd46346e"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/sources/kernel.cu",
+    "file": "01_CUDA/kernel.cu",
+    "sha256": "6f869e8df7036e0009862a02c0979a7443f64898a343820375557d6affae7035"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/sources/profile.hpp",
+    "file": "01_CUDA/profile.hpp",
+    "sha256": "c4500469a508e83dbbb367602f20f6bb99f4b9a71a4c140114f5b3e3c93ab9d2"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/sources/run_suite.ps1",
+    "file": "04_Cases/run_suite.ps1",
+    "sha256": "145b89513e8fcf029e671f8733fa4e0bc378f41f8c5e120d225603ca78a763e7"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/sources/slab_step.cuh",
+    "file": "01_CUDA/slab_step.cuh",
+    "sha256": "f6ef635e39d3a3274bf63e543b1b862b76735ebddb8f4041ef5d0081063f9593"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/sources/SlabFDTD.exe",
+    "file": "01_CUDA/SlabFDTD.exe",
+    "sha256": "31e24a57aac61ea021b5356367d22df4dd1445167eed23f5a06be2fda6bce6fb"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/sources/ten.csv",
+    "file": "03_Models/ten.csv",
+    "sha256": "5f6b8973450e58ed42d41e78e093c3de6dd28da552009b9c092f5f54d54cfb88"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/sources/three.csv",
+    "file": "03_Models/three.csv",
+    "sha256": "d2d2407888069639feb40a56f21da44094c20a776182e2c94a54f2e03dc0143a"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/sources/uniform.csv",
+    "file": "03_Models/uniform.csv",
+    "sha256": "331694510fbd3528d9766c7f163cd98a806fe481edba0eeca4fab4734b152708"
+  },
+  {
+    "src": "25统一分层透射验证/02_MATLAB/read_scene.m",
+    "file": "02_MATLAB/read_scene.m",
+    "sha256": "682d9cfbb41b457347e1330ba31fcec7ce77dc3c23a8320ba625cf366851c995"
+  },
+  {
+    "src": "25统一分层透射验证/02_MATLAB/compare_layers.m",
+    "file": "00_Reference/compare_layers.m",
+    "sha256": "2c9f16dcde7ef169bc70bb7c3794c95b246e1fbfbb38bfe9aa59987227e106da"
+  },
+  {
+    "src": "25统一分层透射验证/02_MATLAB/layer_theory.m",
+    "file": "02_MATLAB/layer_theory.m",
+    "sha256": "93a8989ed6ac14cc82744e89b909df17c668e71e5e4fa77946a6bcb5e037ac88"
+  },
+  {
+    "src": "25统一分层透射验证/02_MATLAB/read_profile.m",
+    "file": "02_MATLAB/read_profile.m",
+    "sha256": "2c8d2b71b62369057fb331d302515a756ae323428cdb1a697febbf39b81d2244"
+  },
+  {
+    "src": "25统一分层透射验证/02_MATLAB/transmission_fuction_test.m",
+    "file": "02_MATLAB/transmission_fuction_test.m",
+    "sha256": "454478d286444a576c9e5d65b5c313adfdd4925b12c6205d4e1e468f1e1c2775"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/batch.json",
+    "file": "00_Reference/Z01_100k/batch.json",
+    "sha256": "704c65197420bc5fd636c6580e23e3c142e2473ac6726a77aaf646809d241de0"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/analysis/comparison.csv",
+    "file": "00_Reference/Z01_100k/analysis/comparison.csv",
+    "sha256": "a9287ebe782222c6e2e9b3e052ee958f129c8c831e3386f68108c712c7774e30"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/analysis/all_metrics.csv",
+    "file": "00_Reference/Z01_100k/analysis/all_metrics.csv",
+    "sha256": "468e9141dd360ddca8160bbaad5f6b7dc1bf98084a2b2c59f5a7d6ce311b4817"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/analysis/diagnostic_50MHz_checks.csv",
+    "file": "00_Reference/Z01_100k/analysis/diagnostic_50MHz_checks.csv",
+    "sha256": "2bc7f980388e4d022a30969cb760cb159c35848eb8a362988fbe905c356dedc0"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/vacuum/status.json",
+    "file": "00_Reference/Z01_100k/vacuum/status.json",
+    "sha256": "6c946c65c94dacb61dcae446e8d38560b28c43945fdaa2b8a8d2929de9716856"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/three/status.json",
+    "file": "00_Reference/Z01_100k/three/status.json",
+    "sha256": "7b783f7b617cf7dc22f87c7bc24612b8777df7e128ec3824a004ea0a3c670a77"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/uniform/status.json",
+    "file": "00_Reference/Z01_100k/uniform/status.json",
+    "sha256": "c564e7900dbf439552a9c7e2febfcdc074193caad715a63a5e91b822549dfdd9"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/ten/status.json",
+    "file": "00_Reference/Z01_100k/ten/status.json",
+    "sha256": "c4bf17e2180d4e82534c8809a458f0b5e1262508cab9edf08f26501f60b8a8d5"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/continuous/status.json",
+    "file": "00_Reference/Z01_100k/continuous/status.json",
+    "sha256": "59de5c30b7f1d2c4d5e60b88f6ee2dbda3fc297a74f09345f1190008b0f854a8"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/vacuum/model.csv",
+    "file": "00_Reference/Z01_100k/vacuum/model.csv",
+    "sha256": "d2d2407888069639feb40a56f21da44094c20a776182e2c94a54f2e03dc0143a"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/three/model.csv",
+    "file": "00_Reference/Z01_100k/three/model.csv",
+    "sha256": "d2d2407888069639feb40a56f21da44094c20a776182e2c94a54f2e03dc0143a"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/uniform/model.csv",
+    "file": "00_Reference/Z01_100k/uniform/model.csv",
+    "sha256": "331694510fbd3528d9766c7f163cd98a806fe481edba0eeca4fab4734b152708"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/ten/model.csv",
+    "file": "00_Reference/Z01_100k/ten/model.csv",
+    "sha256": "5f6b8973450e58ed42d41e78e093c3de6dd28da552009b9c092f5f54d54cfb88"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/continuous/model.csv",
+    "file": "00_Reference/Z01_100k/continuous/model.csv",
+    "sha256": "06d72a6d4e8ae95866a006371863b0bbc02c93a25a3c2f85d77f3766c3747479"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/vacuum/Rcs/geometry.txt",
+    "file": "00_Reference/Z01_100k/vacuum/Rcs/geometry.txt",
+    "sha256": "81db1dd8ec1cfd3bd857288734a16fc2defdf8552fbf6debf308af57f9791bb5"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/vacuum/Rcs/d2_z.csv",
+    "file": "00_Reference/Z01_100k/vacuum/Rcs/d2_z.csv",
+    "sha256": "a4c18ec92837b9919cb51f7ff4971793d68603a9be84d7997927948217342c4e"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/vacuum/Rcs/slab_cells.csv",
+    "file": "00_Reference/Z01_100k/vacuum/Rcs/slab_cells.csv",
+    "sha256": "c890b23ceb2a2174baa55bc26839603fcd000a2895f2fd66d9e96f4aa136a407"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/vacuum/Rcs/yee_z.csv",
+    "file": "00_Reference/Z01_100k/vacuum/Rcs/yee_z.csv",
+    "sha256": "9a885eabdb4655f18a2db6a51ba3e78f19885985bf71dccb989e5194bd9bdea5"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/three/Rcs/geometry.txt",
+    "file": "00_Reference/Z01_100k/three/Rcs/geometry.txt",
+    "sha256": "0315471e7f1162b8afb6a55159d583edbd1700ff3e78487d941520888d2ea24e"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/three/Rcs/d2_z.csv",
+    "file": "00_Reference/Z01_100k/three/Rcs/d2_z.csv",
+    "sha256": "be3fba0843cb91845629a312a7a3cf7a15ac3cb608c2adc2b511a5f99af1d7e7"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/three/Rcs/slab_cells.csv",
+    "file": "00_Reference/Z01_100k/three/Rcs/slab_cells.csv",
+    "sha256": "033b5f967d0949e710d514957eb9cef6564dc68c5084d15da0338461d7831aad"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/three/Rcs/yee_z.csv",
+    "file": "00_Reference/Z01_100k/three/Rcs/yee_z.csv",
+    "sha256": "87deef5250ddd0aff8eb8252274be9cdb0e8649bb88283546e194dae644edf5a"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/uniform/Rcs/geometry.txt",
+    "file": "00_Reference/Z01_100k/uniform/Rcs/geometry.txt",
+    "sha256": "e20ada5d8d7cbadc84113582c4a817cde1e4772f102c27fa026f9c29f45ce0e8"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/uniform/Rcs/d2_z.csv",
+    "file": "00_Reference/Z01_100k/uniform/Rcs/d2_z.csv",
+    "sha256": "749071e08ec0338e182ddecf032a319ed983c96f224c9ef906900268c9d64d31"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/uniform/Rcs/slab_cells.csv",
+    "file": "00_Reference/Z01_100k/uniform/Rcs/slab_cells.csv",
+    "sha256": "af8875a7c99a5cb4d2d44bb6e3a18d2cd4e0ee8b2d53321880569273bbb8b9a7"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/uniform/Rcs/yee_z.csv",
+    "file": "00_Reference/Z01_100k/uniform/Rcs/yee_z.csv",
+    "sha256": "ef8ff2e14e480f81e2a9aacfc486c1e96f2bcbf3a9e3a3631054e171706c0aea"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/ten/Rcs/geometry.txt",
+    "file": "00_Reference/Z01_100k/ten/Rcs/geometry.txt",
+    "sha256": "c7635deb17f8ff9991ee1a10d19633e4020a52591fb27039aeccfc101c86a8ed"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/ten/Rcs/d2_z.csv",
+    "file": "00_Reference/Z01_100k/ten/Rcs/d2_z.csv",
+    "sha256": "b5848ab57619acb266a89387da2f179620e24a51ce85095a42306dede87f2077"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/ten/Rcs/slab_cells.csv",
+    "file": "00_Reference/Z01_100k/ten/Rcs/slab_cells.csv",
+    "sha256": "804bf09044422d83066560ae5193dd7425107af17675f77a1be7418c26365a5a"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/ten/Rcs/yee_z.csv",
+    "file": "00_Reference/Z01_100k/ten/Rcs/yee_z.csv",
+    "sha256": "d8aefc786dc6dc306db94077ace36cddfc7c531fd647504f9c50e6ae1ccc42bd"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/continuous/Rcs/geometry.txt",
+    "file": "00_Reference/Z01_100k/continuous/Rcs/geometry.txt",
+    "sha256": "848abf7d71072e14ae5a5c8f0fb7ee62bf44a2f5bc60f2b5c011983493cfd50d"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/continuous/Rcs/d2_z.csv",
+    "file": "00_Reference/Z01_100k/continuous/Rcs/d2_z.csv",
+    "sha256": "fdb6b1099359e6429399c83de923e97021bd9e8d64e118a8239fbf201bb165f5"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/continuous/Rcs/slab_cells.csv",
+    "file": "00_Reference/Z01_100k/continuous/Rcs/slab_cells.csv",
+    "sha256": "be2be5f448ea085440ca6338520a63c6569337b3923c9752ee2e33a7aa99303f"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/continuous/Rcs/yee_z.csv",
+    "file": "00_Reference/Z01_100k/continuous/Rcs/yee_z.csv",
+    "sha256": "8311cf7d66ec79e75a95dc1a29cb668c433a3fed8748acc03bd65a62fbbe45e3"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/analysis/three/transmission.csv",
+    "file": "00_Reference/Z01_100k/analysis/three/transmission.csv",
+    "sha256": "9bea900c2e114443c618e770b431fd774e09a6e8b1e6d9b2605eb0d655e7e77b"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/analysis/three/diagnostic_50MHz.csv",
+    "file": "00_Reference/Z01_100k/analysis/three/diagnostic_50MHz.csv",
+    "sha256": "5f543c619d4660224b6937e280bc9993bc26f5f0a9de5ef17d53882817cdd68a"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/analysis/three/metrics.csv",
+    "file": "00_Reference/Z01_100k/analysis/three/metrics.csv",
+    "sha256": "9f24c815ddb9d7104d563ad82b1e683b9bc6a1134fe7bb0466f6e9a0882990ed"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/analysis/uniform/transmission.csv",
+    "file": "00_Reference/Z01_100k/analysis/uniform/transmission.csv",
+    "sha256": "55c915807f8e9ea0a036f0bf51053010a07f0113025820d3cf5eeb183aea5a70"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/analysis/uniform/diagnostic_50MHz.csv",
+    "file": "00_Reference/Z01_100k/analysis/uniform/diagnostic_50MHz.csv",
+    "sha256": "18001b8f373047ec8c94bdacc6a322febf4deebeaa60168a2b8e000929634969"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/analysis/uniform/metrics.csv",
+    "file": "00_Reference/Z01_100k/analysis/uniform/metrics.csv",
+    "sha256": "889b751103a0a31eca1096f5a6600e4b6bdbb62168d00dd40b9c6e969a1d921b"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/analysis/ten/transmission.csv",
+    "file": "00_Reference/Z01_100k/analysis/ten/transmission.csv",
+    "sha256": "146b24d592b991a4df959c7543d88262ddd6f59bcb1c565b156e197d55887187"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/analysis/ten/diagnostic_50MHz.csv",
+    "file": "00_Reference/Z01_100k/analysis/ten/diagnostic_50MHz.csv",
+    "sha256": "fabdb97ef9b126a9f8c2b7478598c93ecc92d77f438f82c79acae46dec97cd86"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/analysis/ten/metrics.csv",
+    "file": "00_Reference/Z01_100k/analysis/ten/metrics.csv",
+    "sha256": "69bdde82c1bf95f497efd93caa2d024f94365d61b9be254b9740fd3171fcdf45"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/analysis/continuous/transmission.csv",
+    "file": "00_Reference/Z01_100k/analysis/continuous/transmission.csv",
+    "sha256": "708cfa3c65ac3ed1c9583456a49746c903a6b82d74e417cfe3eb0511a888505b"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/analysis/continuous/diagnostic_50MHz.csv",
+    "file": "00_Reference/Z01_100k/analysis/continuous/diagnostic_50MHz.csv",
+    "sha256": "fa26a6d675024452984881b9c7dd9ee062aa8c265ab8176850a918c5dcb56b16"
+  },
+  {
+    "src": "25统一分层透射验证/05_Results/Z01_100k/analysis/continuous/metrics.csv",
+    "file": "00_Reference/Z01_100k/analysis/continuous/metrics.csv",
+    "sha256": "270c536adab2f9eb1eb60c7cfb140fe93322de073d36efd3cb2742fb2251bfa4"
+  }
+]

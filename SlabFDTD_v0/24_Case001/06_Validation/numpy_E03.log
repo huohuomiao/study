@@ -1,0 +1,14 @@
+native GHz max abs diff = 2.842170943e-14
+D2 FFT vs MATLAB max abs diff = 9.485749681e-16
+D3 FFT vs MATLAB max abs diff = 1.601186417e-15
+TM fixed-point matrix vs historical theory routine max abs diff = 6.338365871e-10
+TM MATLAB vs E03 max abs diff = 4.531559934e-15
+amplitude_RMSE_dB [2D/TM, 3D/TM, 3D/2D] [0.08279457    0.14594390171 0.11615219558]
+Recomputed amplitude_RMSE_dB max abs diff = 2.942091015e-15
+phase_RMSE_deg [2D/TM, 3D/TM, 3D/2D] [0.44640208579 0.76744105597 0.72948964772]
+Recomputed phase_RMSE_deg max abs diff = 2.442490654e-15
+0.05GHz D3_75pct_dB max abs diff = 3.552713679e-15
+0.05GHz D3_full_dB max abs diff = 0
+110GHz D3_75pct_dB max abs diff = 5.551115123e-17
+110GHz D3_full_dB max abs diff = 2.636779683e-15
+PASS: historical

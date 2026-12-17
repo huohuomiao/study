@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SlabFDTD v0 · 等离子体透射验证</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#122f48;background:#f2f5f6;font:15px/1.65 "Microsoft YaHei",system-ui,sans-serif}
+main{width:min(1088px,94vw);margin:27px auto 32px}a{color:#08685f;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{color:#b14e1f}
+header,footer,.title,.stage,.aux{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header{font-weight:650;letter-spacing:.04em;border-bottom:1px solid #bfcdd1;padding:0 0 13px}
+small,footer,p{color:#4c6575}small{letter-spacing:.06em}p{margin:3px 0 0}.title{margin:22px 0}
+h1,h2,h3{margin:0;line-height:1.4}h1{font-size:clamp(25px,3.2vw,36px);font-weight:720;letter-spacing:.025em}h2{font-size:19px}h3{font-size:18px}
+.mark{font:600 14px ui-monospace,Consolas,monospace;color:white;background:#136b63;padding:3px 10px;border-radius:4px}
+.aux{font-size:14px;flex-wrap:wrap;justify-content:flex-start;gap:9px 20px}.box{border:1px solid #d4dfe2;background:white;border-radius:10px;overflow:hidden}
+.stage{padding:16px 23px;display:grid;grid-template-columns:56px minmax(240px,1fr) minmax(255px,.85fr) 120px}
+.stage+.stage{border-top:1px solid #dae4e6}.stage p{font-size:14px}.n{font:600 25px Consolas,monospace;color:#08685f}.go{padding:7px 12px;background:#edf6f4;text-align:center;text-decoration:none;border:1px solid #b3d7cd;border-radius:5px;font-weight:bold;font-size:14px}
+.go:hover{color:#fff;background:#08685f}.info{margin-top:20px;padding:20px 24px}.info>p{font-size:14px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;margin:13px 0;white-space:nowrap}
+td,th{padding:7px 12px;border-bottom:1px solid #e1e8ec;text-align:right}th:first-child{text-align:left}thead{background:#edf3f6;color:#476174}td{font:15px Consolas,monospace}
+td:nth-of-type(3){color:#08685f;background:#f3faf8;font-weight:600}footer{font-size:13px;flex-wrap:wrap;margin:16px 0}
+@media(max-width:875px){.stage{grid-template-columns:36px auto 112px;padding:16px;gap:10px}.stage .aux{grid-column:2/4}.go{grid-row:1;grid-column:3}.info{padding:16px}.title{display:block}.title .aux{margin-top:8px}}
+@media(max-width:570px){header small{display:none}.stage{grid-template-columns:28px 1fr 94px;padding:12px;gap:8px}.stage p{display:none}h3{font-size:16px}.go{font-size:12px;padding:6px}.aux{gap:6px 12px;font-size:13px}.n{font-size:20px}}
+</style><main>
+<header><div>SlabFDTD &nbsp; <span class="mark">v0</span></div><small>2026.12.17　/　CUDA + MATLAB</small><a href="README.md">运行与复算说明</a></header>
+<div class="title"><div><h1>分层等离子体透射验证</h1><p>45° TM 斜入射　·　110 GHz 高斯脉冲　·　二维、三维与分层理论</p></div>
+<nav class="aux"><a href="25_Layers/03_Models/README.md">模型输入</a><a href="26_Windows/07_Docs/方案与口径.md">比较方法</a><a href="audit/files.csv">文件来源</a></nav></div>
+<div class="box">
+<div class="stage"><span class="n">24</span><div><h3>三层基准与投影坐标</h3><p>真空与等离子体各 10 万步，核对两个取样位置。</p></div>
+<nav class="aux"><a href="24_Case001/05_Results/Case001_100k/model/model_grid.png">模型图</a><a href="24_Case001/05_Results/Case001_100k/analysis/coordinate_check.png">坐标核验</a><a href="24_Case001/05_Results/Case001_100k/analysis/transmission.csv">逐频表</a></nav><a class="go" href="24_Case001/05_Results/Case001_100k/analysis/report.html">打开报告 →</a></div>
+<div class="stage"><span class="n">25</span><div><h3>四种密度剖面与理论对比</h3><p>均匀、三层、十层和连续梯度共用真空参考。</p></div>
+<nav class="aux"><a href="25_Layers/05_Results/Z01_100k/analysis/model_profiles.png">剖面图</a><a href="25_Layers/05_Results/Z01_100k/analysis/comparison.csv">比较表</a><a href="25_Layers/02_MATLAB/layer_theory.m">理论代码</a></nav><a class="go" href="25_Layers/05_Results/Z01_100k/analysis/report.html">打开报告 →</a></div>
+<div class="stage"><span class="n">26</span><div><h3>固定步长下的时窗比较</h3><p>在同一记录中截取前 10 万、20 万、40 万步。</p></div>
+<nav class="aux"><a href="26_Windows/05_Results/Z02_400k/analysis/rmse.png">误差图</a><a href="26_Windows/05_Results/Z02_400k/analysis/summary.csv">主表</a><a href="26_Windows/05_Results/Z02_400k/analysis/all_windows.mat">MAT 数据</a></nav><a class="go" href="26_Windows/05_Results/Z02_400k/analysis/report.html">打开报告 →</a></div></div>
+<section class="box info"><h2>三维透射系数与 TM 理论的差异</h2><p>2.112 至 109.824 GHz，三段时窗共有 52 个原生频点。各频点等权计算均方根误差。</p>
+<div class="scroll"><table><thead><tr><th>密度剖面</th><th>10 万步幅度 / dB</th><th>20 万步幅度 / dB</th><th>40 万步幅度 / dB</th><th>40 万步相位</th><th>40 万步幅差最大处 / GHz</th></tr></thead><tbody><tr><th scope="row">均匀</th><td>0.27192</td><td>0.14778</td><td>0.13736</td><td>0.76222°</td><td>19.008</td></tr><tr><th scope="row">三层</th><td>0.14594</td><td>0.14010</td><td>0.14011</td><td>0.76435°</td><td>52.800</td></tr><tr><th scope="row">十层</th><td>0.27773</td><td>0.15353</td><td>0.15344</td><td>0.87968°</td><td>48.576</td></tr><tr><th scope="row">连续梯度</th><td>0.19440</td><td>0.17165</td><td>0.17122</td><td>1.06918°</td><td>50.688</td></tr></tbody></table></div>
+<p>40 万步的原生频率间隔为 528 MHz。50 MHz 可用有限时窗直接求和，不能据此认定已达到 50 MHz 独立分辨率。</p></section>
+<footer><nav class="aux"><a href="26_Windows/07_Docs/低频核验/最大误差及对应频点原值.csv">最大误差</a><a href="26_Windows/07_Docs/低频核验/低频逐频直接求和_含50MHz.csv">低频直接求和</a><a href="26_Windows/07_Docs/低频核验/透射系数_原生频点逐频原值.csv">原生频点数据</a></nav><span>离线查看　·　请保留三个阶段的相对路径</span></footer>
+</main></html>

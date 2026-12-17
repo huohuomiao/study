@@ -1,0 +1,587 @@
+{
+  "24_Case001/05_Results/Case001_100k/analysis/compared_to_E03.csv": {
+    "stage": 24,
+    "raw_only": false,
+    "sha256": "c3281f11e2f97899e213bf2a5f225a2b8beb98bbe21d2523d83f35294dd02202"
+  },
+  "24_Case001/05_Results/Case001_100k/analysis/coordinate_check.csv": {
+    "stage": 24,
+    "raw_only": true,
+    "sha256": "e879f18225360c7d19ff7754abba8b502eef036d5f0e3b6080ab08fcbe1238df"
+  },
+  "24_Case001/05_Results/Case001_100k/analysis/coordinate_metrics.csv": {
+    "stage": 24,
+    "raw_only": true,
+    "sha256": "03aa0b14b5cd65f4e258b38152ebe234b9c597120b593183c9cf04f0df322b44"
+  },
+  "24_Case001/05_Results/Case001_100k/analysis/coordinate_spectrum.csv": {
+    "stage": 24,
+    "raw_only": true,
+    "sha256": "71a924457e7abd8595308e50688c5d14346514c13bc104633f2ce4ce8d339fa2"
+  },
+  "24_Case001/05_Results/Case001_100k/analysis/frequency_bands.csv": {
+    "stage": 24,
+    "raw_only": false,
+    "sha256": "0d883e2fd53cdfca752688c766adbfd8a656eb523de226f262172480ba1e7afc"
+  },
+  "24_Case001/05_Results/Case001_100k/analysis/frequency_diagnostic.csv": {
+    "stage": 24,
+    "raw_only": false,
+    "sha256": "85ff689afdeff9ac80746afe7001cfbe7d089afd6bc5c55defa38d53fd6e5bd1"
+  },
+  "24_Case001/05_Results/Case001_100k/analysis/historical_traces.csv": {
+    "stage": 24,
+    "raw_only": true,
+    "sha256": "d16ba09e77aa78060fcdc435f061c276bc418f0a5a48d3828aeeb13a33a8f27a"
+  },
+  "24_Case001/05_Results/Case001_100k/analysis/metrics.csv": {
+    "stage": 24,
+    "raw_only": false,
+    "sha256": "1adb1b509baa11db606ef8296852e108ea9e7a1ade8e281a00fd3a8bd03f271d"
+  },
+  "24_Case001/05_Results/Case001_100k/analysis/reflection_diagnostic.csv": {
+    "stage": 24,
+    "raw_only": false,
+    "sha256": "e1cf443f22d8e385cfe6776c474707e09deda4cec7140b5418d9515691d57b3d"
+  },
+  "24_Case001/05_Results/Case001_100k/analysis/transmission.csv": {
+    "stage": 24,
+    "raw_only": false,
+    "sha256": "4a8d0fd0dbb25c5f9986ea1daab2d4c388fed7f47ee9f5200d217460a935b3f8"
+  },
+  "24_Case001/05_Results/Case001_100k/analysis/waveforms.csv": {
+    "stage": 24,
+    "raw_only": false,
+    "sha256": "0246220e989ad664436e8ac589083c3e1d051f8a9c9bb999900139a78f0f7ca9"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/all_metrics.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "468e9141dd360ddca8160bbaad5f6b7dc1bf98084a2b2c59f5a7d6ce311b4817"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/band_sensitivity.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "ab8f2326fabdd3fe3b0f2d9bf2c67d9754457a8eaa11ab3e3fd6b37147c96f31"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/bands.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "fb5ca9e4ccdc15e7b6418766f12eaba6f45d0cbf03141a8cf7cb42a77b6bd284"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/comparison.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "a9287ebe782222c6e2e9b3e052ee958f129c8c831e3386f68108c712c7774e30"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/continuous/diagnostic_50MHz.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "fa26a6d675024452984881b9c7dd9ee062aa8c265ab8176850a918c5dcb56b16"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/continuous/diagnostic_50MHz_theory_check.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "8a66edb06eb3f40d3cd26e36466a2217b3dbe5eca4052e47cefd3828605531b2"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/continuous/frequency_diagnostic.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "804356e62c9fabf70ce2da11d67a19addf04ba35e5a55e68a5d800cf48b83efc"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/continuous/metrics.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "270c536adab2f9eb1eb60c7cfb140fe93322de073d36efd3cb2742fb2251bfa4"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/continuous/reflection_diagnostic.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "34531e88fc797b180f7058ed67bb2a22f7b8e8e6db2ba84e6c9fde8ba3de422d"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/continuous/theory_convergence.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "efbd6fb33082fd892ae44144dbb353760f43705be5ff21019deb63f52749c065"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/continuous/transmission.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "708cfa3c65ac3ed1c9583456a49746c903a6b82d74e417cfe3eb0511a888505b"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/diagnostic_50MHz_checks.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "2bc7f980388e4d022a30969cb760cb159c35848eb8a362988fbe905c356dedc0"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/diagnostics.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "1a2cc67558772cbb82fb78e4bb04e4daf521f138fd2494e2ce4206a4d081096a"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/ten/diagnostic_50MHz.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "fabdb97ef9b126a9f8c2b7478598c93ecc92d77f438f82c79acae46dec97cd86"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/ten/diagnostic_50MHz_theory_check.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "332bcc6c9ca87e0cf81a1a278dc1ca1dc85dce2a347cd7ed15605fdd89e8dbd8"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/ten/frequency_diagnostic.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "aacee0fc691bb4481ccd325e9dba1a316a25b2c1dec4948cb291daf1687f23aa"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/ten/metrics.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "69bdde82c1bf95f497efd93caa2d024f94365d61b9be254b9740fd3171fcdf45"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/ten/reflection_diagnostic.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "8a508ee999bc66e025860596ff653a845a17546a097b97528a7e627eb6235e3a"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/ten/theory_convergence.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "4a9724d28cbc7c68b09f565a8d63ea7dce85c583b2869e2cd413ae1f7c40cf42"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/ten/transmission.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "146b24d592b991a4df959c7543d88262ddd6f59bcb1c565b156e197d55887187"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/ten_vs_continuous.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "4327ae8cf31ed5452ace0e18af695b96a2afb2728b9603492a3f2959790cd3b1"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/ten_vs_continuous_bands.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "71575cc55759d7903f8b083575ece50b83201ff98516d8aa8384208aead40259"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/ten_vs_continuous_metrics.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "bbea24c55d193aa0fa92ad7ca335983278c77f83297d4dfd43226540dc2785d0"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/three/diagnostic_50MHz.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "5f543c619d4660224b6937e280bc9993bc26f5f0a9de5ef17d53882817cdd68a"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/three/diagnostic_50MHz_theory_check.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "4c8465cbf3c5d6e22d2696405b3a18d6b92fd967ff604838fe39a03c5cd59dd1"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/three/frequency_diagnostic.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "4f457b6122875bcb60966e02440950fdfe64c352f7f0ad80f2d068ea60f23471"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/three/metrics.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "9f24c815ddb9d7104d563ad82b1e683b9bc6a1134fe7bb0466f6e9a0882990ed"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/three/reflection_diagnostic.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "cff44cbb66cbf1bf1b1d493a0265f5e13d505339c7b0bf46b148484dde695a51"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/three/theory_convergence.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "e216c4a5129ef6b4c182e7f4d6fe9857fc9541f60dc71e5d0a4f59643041a397"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/three/transmission.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "9bea900c2e114443c618e770b431fd774e09a6e8b1e6d9b2605eb0d655e7e77b"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/three/versus_case001.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "668905ec25b104347b807e2d1726333b45913241f7920f5c7961d2692f7d66a1"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/uniform/diagnostic_50MHz.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "18001b8f373047ec8c94bdacc6a322febf4deebeaa60168a2b8e000929634969"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/uniform/diagnostic_50MHz_theory_check.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "71986fb0aeb450b166a645938515a039df40b658806d44588fa699b04527d7fb"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/uniform/frequency_diagnostic.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "f5465980e91c93dfdb7583ad29e23b5ab74a1cc3e8c1cf962b718f91e06df476"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/uniform/metrics.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "889b751103a0a31eca1096f5a6600e4b6bdbb62168d00dd40b9c6e969a1d921b"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/uniform/reflection_diagnostic.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "50d689f0ad23a72d31e761a9971ad6d66a1fdeb0ad18dc9657a8b1c81d334004"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/uniform/theory_convergence.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "95ad184cec4381dfa8a309b116a90c605600567503f67cbde37b6e3101816880"
+  },
+  "25_Layers/05_Results/Z01_100k/analysis/uniform/transmission.csv": {
+    "stage": 25,
+    "raw_only": false,
+    "sha256": "55c915807f8e9ea0a036f0bf51053010a07f0113025820d3cf5eeb183aea5a70"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/bands.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "044ef5733452d120d459c21de7780d1be4a6da17ef2fe001d66efec6631ec636"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/changes.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "2248b2806dfe0ec7e589c0586b010443d46a5baed12a83943f5a2d068f1bbcc3"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/common.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "cb6900aeb8956fc09da7c757f3c2033b15f8f0df8fc504e72410cf985ea979fe"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/continuous/changes.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "7426134aee7362aadb5de2e7b2a5968d66de2ebf555813472db605e62b252a44"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/continuous/common.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "c156d3d15c6ed1c7877df514ed1d9efe1e3e046e7469f836ff13de7bd6ae0f8f"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/continuous/dense.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "0dd178b04a7ca4504ca9e14a3bc177ebf89e4677e3d30e5456da7e37cf0b5563"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/continuous/diagnostics.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "b678749418dee578223ab78760b9aa1aceefbcb1c144dc2e277ef8c41c265409"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/continuous/direct.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "e4c3498aa61244844533829cacd303fdb26449233992f7bddb389160e44702c8"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/continuous/endpoints.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "e79a2fa3f12b97674975f0f93c38f1ed002a3c2dc1203b28d7b62b5e5d5a1759"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/continuous/focus.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "e7982605b7d4b075ae8d6d5bd762173f47f07424a350c7c3b9a618f15ef7f5be"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/continuous/legacy.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "839295807dfe208e999d54a924ad2a9b8b45025f1c3ea06d54d80f53d1b41f73"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/continuous/metrics.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "c63f43ae377460f4ad9f8abe147c3c2d315fcfe9265631103825206acb362e6a"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/continuous/native.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "a33e860df48f88a44ba738c9ace8a22e42e990b4620a3299c5a5d79f29210985"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/continuous/native_metrics.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "8a0dd564f5fe4553065fffb15acab928442c6dfe8725873d45b3b9b7c74dc043"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/continuous/theory.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "d5c6424332770fbbbac87423c8ee14f8817bea6b1e23fb22f35a19e66cbee4f4"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/continuous/theory50.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "8a66edb06eb3f40d3cd26e36466a2217b3dbe5eca4052e47cefd3828605531b2"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/continuous/trends.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "ada159fe45779f497b695703940ce1c26e317a0967f870ba9882c92d624c12e0"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/dense_summary.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "434b5a1d302b4fe3b7d5d21bd531dc1740842df67aa1d3fa740aa0b181a4c1b1"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/diagnostics.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "6728aef193aec2498f2f13d1a19d41d99937fb563200968ca11ba1f0daa88d06"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/endpoints.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "5b52d6e6182a4bf707482709b70e37b4cf554ac4007bc687074be4a7ffdbc18b"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/focus.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "0af9f478c874d01a41869665383d2d0e0f58f8405a1a5ccc87b60f12b677a39a"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/legacy.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "d33a591c040d15d00e8539431242047f91b6ec98c1b4f7f5d0db880ff05bc5a7"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/metrics.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "e0b435379103fe0c2ae0304ce8ed16f1ff5f1b3a0d2a56e42fe5e67637f94255"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/native_summary.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "391da9b0cf617272dc637613d136edb25aca94dc285431d93a529276feba65dd"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/summary.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "361c774e8979b0597b23fa38621579a2fb61707fc476b7a7816943e418487d56"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/ten/changes.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "8aba04ef6b9b1028297bfda43259154bb43792492b199ca9f94693a374356452"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/ten/common.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "4cf9e6aabcc0f3888c626984a823ee4176826e8fc1371697a57cec150003f862"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/ten/dense.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "a2f1e9fba3bcef68972b08577b3086f8458bea468f3ceb1f54c0840b42fc8986"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/ten/diagnostics.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "7012969ecff590865d157ea2547bdcb0f7e9dbb59155656c973342dcc94ff31b"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/ten/direct.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "03b51ab1d2a63da85b75a877dac7457dd2dd5a0658574c59e7c4419d336a9b3b"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/ten/endpoints.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "f73ec8b9362de57f200a9dd29982919b975e0470fc2a85062dfef88232a45aad"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/ten/focus.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "9248fdd8f1ffbf94fa8e417d4eb284981976424ed49abc7eb717527c32db55c3"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/ten/legacy.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "5fee4c35d3f6b342316e39791098a566e8079eff58259383fdebacaaaf58dd50"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/ten/metrics.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "78339f57fff10a8f57e0d310a605e4be3238d0c782c65673d8f53ed635b44538"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/ten/native.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "bd8fbd76b5238b2df527872014ff3cfc4465bde7b17cf44f286036934df7c8b4"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/ten/native_metrics.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "ee0a80104f106f9dbfbd342745479f7e2e24c2c49242c02f1c5677e92a7fbc46"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/ten/theory.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "be15dffd19b8ab2219226cc2d77f3e60f5a2b1479c6a5c6cb1365551b44259fe"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/ten/theory50.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "332bcc6c9ca87e0cf81a1a278dc1ca1dc85dce2a347cd7ed15605fdd89e8dbd8"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/ten/trends.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "c37da18554c99994dc1e877b763d598bade0216f785e114b45f7498bcf9a1905"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/three/changes.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "5450b4887db5e5a89eae650742d99a734026c7f0348eb0d5886b4636a55ee9b3"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/three/common.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "9e09316f8a0c256fe8162844880bfd51e00e3c7f11e60acda12f8c976d8418cd"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/three/dense.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "8428b09fe90010d932ef1498205f09c5cbaedad3c05a453454e0434e8cc9d133"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/three/diagnostics.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "04e1668a369443de47719006f4b7e48e1fa26dcae0041b01cf8986bbee837b1b"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/three/direct.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "8a930d105ea46df31963d1d69ed522afe5d5d8852a79cfb1c069f3617b563833"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/three/endpoints.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "5d8a8a24dee52c7d70d0ba4559a87c3058f8d7eb8051abd75e4e7a81db1beea3"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/three/focus.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "b94222004326ccec92a1965d50bfbc3907b6123c68fa69d32acae4deb86f45d3"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/three/legacy.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "9e227ee0b8c4a663effc9e89c085d805890988deb3810c797633e09513eab826"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/three/metrics.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "420284ca641a522164158731b7c0492a6b4982f5d5517fa644abf02890acda79"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/three/native.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "92729106f484650b235c0413c727e43a9f3704d75bae6aab399f574bf23d48f8"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/three/native_metrics.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "7799bb3f4dd489a45339e5c5e569afe6aa48d48b96466a8b8362eb107c509028"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/three/theory.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "b642805f18842c523e910f9bb608e8fa4a88dc825340895beb29b621705ee78c"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/three/theory50.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "4c8465cbf3c5d6e22d2696405b3a18d6b92fd967ff604838fe39a03c5cd59dd1"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/three/trends.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "a070e973815a97182a567d1f3564760b614e45d2ef70b1ff9948a4763c6f0eff"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/trends.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "9963efb795d6be08c0d69b293d5c504e829e7548131302737f83763fd38206c2"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/uniform/changes.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "074683d43c70233408105761c674b8b94c3fca3c0a5251be34adcf0544b84b3e"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/uniform/common.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "319d46e2a504b0631a951a24f3ac8b44e6ddaff2a28499e077a44bafc9d5622b"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/uniform/dense.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "b0295b2306ad51162613b545fd4eb55e224cbb2793976d8f8a5d819ca7cf4e96"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/uniform/diagnostics.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "f7dcea5ac4f39678f827e8ae3916fa385a858d6d681d5e046d800f3032bf9433"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/uniform/direct.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "10ccf0f4ce0da55d82a3c1d27d9d7d7fec8813405ed59dc125a251397aa23564"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/uniform/endpoints.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "0ef964f4bad0c7d602a88fb2f331a16acd76b51ae541a8d96d3aea1ee8a4b2ed"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/uniform/focus.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "cfbcb2d913bd21cbb5869d7f56ef88b5dba1eb9d56d43274ded61dac1cd4134c"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/uniform/legacy.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "798459f9a7adb0a0ac712cc875b981b02122664045987ed3862bc5689339344f"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/uniform/metrics.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "4709e15e523b2de3df296c918d88d308b20a8a881aaa2c6f06e7b892d3ae704b"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/uniform/native.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "3fb3cece8d2c5e814e71ab6c3549f6621b7f0abf0f76a2b95830fd2eca112bc4"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/uniform/native_metrics.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "1ad83a5816d42b6333086e79a6ed2c52a2da6702bc0b8bcbe220f3d47ca1243e"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/uniform/theory.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "1731d7e8342073eca015518ea6767d76329f52c767a01bbfa4b7a1cb7b59fac4"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/uniform/theory50.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "71986fb0aeb450b166a645938515a039df40b658806d44588fa699b04527d7fb"
+  },
+  "26_Windows/05_Results/Z02_400k/analysis/uniform/trends.csv": {
+    "stage": 26,
+    "raw_only": false,
+    "sha256": "4c6932054a5a1379b00f693aaf12ed5f4a51c7428d3018b4445cb08ed3a33d0c"
+  }
+}

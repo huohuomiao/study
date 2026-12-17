@@ -1,0 +1,42 @@
+{
+  "name": "historical",
+  "history": true,
+  "N": 100000,
+  "dt_s": 4.7348484848484846E-15,
+  "duration_s": 4.7348484848484841E-10,
+  "resolution_Hz": 2.1120000000000002E+9,
+  "valid_count": 52,
+  "valid_min_Hz": 2.1120000000000002E+9,
+  "valid_max_Hz": 1.0982400000000002E+11,
+  "peak_Ne_m3": 3.0E+19,
+  "nu_Hz": 2.0E+9,
+  "metrics": [
+    {
+      "pair": "2D vs TM",
+      "bins": 52,
+      "amplitude_RMSE_dB": 0.082794569996570658,
+      "phase_RMSE_deg": 0.44640208578580054,
+      "max_abs_dB": 0.29556865350502193,
+      "max_abs_deg": 2.3743067618587359
+    },
+    {
+      "pair": "3D vs TM",
+      "bins": 52,
+      "amplitude_RMSE_dB": 0.14594390170988797,
+      "phase_RMSE_deg": 0.76744105597488332,
+      "max_abs_dB": 0.3097741824951008,
+      "max_abs_deg": 1.3757987305909125
+    },
+    {
+      "pair": "3D vs 2D",
+      "bins": 52,
+      "amplitude_RMSE_dB": 0.11615219558415836,
+      "phase_RMSE_deg": 0.729489647724054,
+      "max_abs_dB": 0.32131702086173775,
+      "max_abs_deg": 3.1489442587364289
+    }
+  ],
+  "df_check_abs": 2.9594524856965341E-15,
+  "B_tail_over_peak": 0.000535345476917166,
+  "B_vac_tail_over_peak": 1.5503090894463056E-7
+}

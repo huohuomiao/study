@@ -1,0 +1,305 @@
+PASS v0 SHA-256: 500 files
+Working directory: D:\work3\.slab_release_1dad68b02e\release\v0_work_tjp8vd1a
+PASS restored raw files: 52
+       pair       bins    amplitude_RMSE_dB    phase_RMSE_deg    max_abs_dB    max_abs_deg
+    __________    ____    _________________    ______________    __________    ___________
+
+    "2D vs TM"     52         0.082795             0.4464         0.29557        2.3743   
+    "3D vs TM"     52          0.14594            0.76744         0.30977        1.3758   
+    "3D vs 2D"     52          0.11615            0.72949         0.32132        3.1489   
+
+Max absolute change from historical E03 at native bins [dB 3D 2D TM, deg 3D 2D TM]
+   1.0e-11 *
+
+    0.0544    0.0487    0.0048    0.2387    0.2501    0.0369
+
+Case001_100k N=100000 dt=4.734848484848485e-15 df=2.112000 GHz valid=52/52
+plasma replay-vs-CUDA max = 0, projected-vs-interpolated max = 4.94066e-324
+vacuum replay-vs-CUDA max = 0, projected-vs-interpolated max = 4.94066e-324
+     scene      column         field         peak_abs    peak_step    E03_peak_abs    E03_peak_step    max_abs_diff    relative_L2
+    ________    ______    _______________    ________    _________    ____________    _____________    ____________    ___________
+
+    "plasma"       6      "d2_Ey_231_121"    0.14832       17862        0.14832           17862                  0              0 
+    "plasma"       7      "d2_Ey_231_371"    0.70704       11517        0.70704           11517                  0              0 
+    "plasma"      14      "d3_before_ex"     0.14634       17891        0.14634           17891         2.6229e-15     1.4281e-14 
+    "plasma"      20      "d3_after_ex"      0.70694       11550        0.70694           11550         4.6005e-15     1.0428e-14 
+    "vacuum"       6      "d2_Ey_231_121"    0.70704       17174        0.70704           17174         3.1063e-15     2.3254e-14 
+    "vacuum"       7      "d2_Ey_231_371"    0.70704       11517        0.70704           11517         1.3111e-14     4.2103e-14 
+    "vacuum"      14      "d3_before_ex"     0.70674       17207        0.70674           17207         6.1002e-15     2.8047e-14 
+    "vacuum"      20      "d3_after_ex"      0.70694       11550        0.70694           11550         1.2771e-14     4.0588e-14 
+
+     scene      probe     j2      relative_L2_against_D2    max_abs_diff    repeat_max_abs    interpolation_max_abs
+    ________    _____    _____    ______________________    ____________    ______________    _____________________
+
+    "plasma"     "B"       231            0.063359             0.011796           0                4.9407e-324     
+    "plasma"     "B"     229.5            0.017703            0.0028355           0                4.9407e-324     
+    "plasma"     "A"       231            0.035032             0.021164           0                4.9407e-324     
+    "plasma"     "A"     229.5           0.0020305            0.0013363           0                4.9407e-324     
+    "vacuum"     "B"       231            0.034627             0.021095           0                4.9407e-324     
+    "vacuum"     "B"     229.5           0.0010333           0.00067066           0                4.9407e-324     
+    "vacuum"     "A"       231            0.034836             0.021163           0                4.9407e-324     
+    "vacuum"     "A"     229.5          0.00057914           0.00031839           0                4.9407e-324     
+
+           pair            amplitude_RMSE_dB    phase_RMSE_deg
+    ___________________    _________________    ______________
+
+    "2D j231 vs TM"             0.082795             0.4464   
+    "2D j229.5 vs TM"           0.082807            0.44641   
+    "3D vs 2D j231"              0.11615            0.72949   
+    "3D vs 2D j229.5"             0.1162            0.72972   
+    "2D j229.5 vs j231"       0.00021503          0.0013599   
+
+uniform
+    slices    max_change_dB    max_change_deg    max_original_150_abs_diff
+    ______    _____________    ______________    _________________________
+
+     150            0                0                  4.3623e-13        
+
+Case001 three-layer transfer max abs change 4.83053224e-12
+three
+    slices    max_change_dB    max_change_deg    max_original_150_abs_diff
+    ______    _____________    ______________    _________________________
+
+     150            0                0                  2.4416e-12        
+
+ten
+    slices    max_change_dB    max_change_deg    max_original_150_abs_diff
+    ______    _____________    ______________    _________________________
+
+     150            0                0                  8.5144e-13        
+
+continuous
+    slices    max_change_dB    max_change_deg    max_original_150_abs_diff
+    ______    _____________    ______________    _________________________
+
+      150               0                 0             4.4626e-13        
+      600       0.0082729          0.045736             4.4626e-13        
+     1200      0.00040719         0.0022651             4.4626e-13        
+     2400      0.00010171        0.00056597             4.4626e-13        
+     4800      2.5421e-05        0.00014147             4.4626e-13        
+
+example_variable_nu
+    slices    max_change_dB    max_change_deg    max_original_150_abs_diff
+    ______    _____________    ______________    _________________________
+
+      150               0                 0                 NaN           
+      600       0.0012999          0.008015                 NaN           
+     1200      6.4935e-05        0.00040034                 NaN           
+     2400      1.6233e-05        0.00010008                 NaN           
+     4800      4.0582e-06         2.502e-05                 NaN           
+
+            model             mean_Ne        min_Ne        max_Ne      max_150_vs_ref_dB    max_150_vs_ref_deg     last_dB       last_deg 
+    _____________________    __________    __________    __________    _________________    __________________    __________    __________
+
+    "uniform"                  1.11e+19      1.11e+19      1.11e+19                0            3.9032e-15                 0             0
+    "three"                    1.11e+19         3e+17         3e+19                0            4.3344e-15                 0             0
+    "ten"                      1.11e+19    4.9205e+17    2.7467e+19                0            3.7355e-15                 0             0
+    "continuous"               1.11e+19    3.0168e+17    2.9827e+19        0.0088072              0.048709        2.5421e-05    0.00014147
+    "example_variable_nu"    1.0499e+19    3.7261e+17         2e+19        0.0013851             0.0085404        4.0582e-06     2.502e-05
+
+         0.082794569996605        0.0827945699966054         0.446402085792151         0.446402085785829
+         0.145943901709912         0.145943901709912         0.767441055982671         0.767441055974906
+         0.116152195584161         0.116152195584161          0.72948964772403          0.72948964772403
+
+     model       comparison      bins     RMSE_dB       RMSE_deg 
+    _______    ______________    ____    __________    __________
+
+    "three"    "D2-TM"            52       0.082795        0.4464
+    "three"    "D3-TM"            52        0.14594       0.76744
+    "three"    "D3-D2"            52        0.11615       0.72949
+    "three"    "D2aligned-TM"     52       0.082807       0.44641
+    "three"    "D3-D2aligned"     52         0.1162       0.72972
+    "three"    "D2aligned-D2"     52     0.00021503     0.0013599
+    "three"    "D2-gridTM"        52       0.082795        0.4464
+    "three"    "D3-gridTM"        52        0.14594       0.76744
+    "three"    "gridTM-TM"        52              0    7.5204e-16
+
+Case001 replay test passed. No new CUDA data used.
+      model      comparison    bins    RMSE_dB     RMSE_deg
+    _________    __________    ____    ________    ________
+
+    "uniform"     "D2-TM"       52      0.26715     0.8077 
+    "uniform"     "D3-TM"       52      0.27192    0.89967 
+    "uniform"     "D3-D2"       52     0.063834     0.4066 
+
+     model     comparison    bins    RMSE_dB     RMSE_deg
+    _______    __________    ____    ________    ________
+
+    "three"     "D2-TM"       52     0.082795     0.4464 
+    "three"     "D3-TM"       52      0.14594    0.76744 
+    "three"     "D3-D2"       52      0.11615    0.72949 
+
+Three vs Case001, max abs delta (2D 3D theory, dB then deg):    1.0e-09 *
+
+    0.0000    0.0000    0.0000    0.0005    0.0004    0.2134
+
+    model    comparison    bins    RMSE_dB    RMSE_deg
+    _____    __________    ____    _______    ________
+
+    "ten"     "D2-TM"       52     0.23266     1.5364 
+    "ten"     "D3-TM"       52     0.27773     1.6902 
+    "ten"     "D3-D2"       52     0.14677    0.89114 
+
+       model        comparison    bins    RMSE_dB    RMSE_deg
+    ____________    __________    ____    _______    ________
+
+    "continuous"     "D2-TM"       52     0.10547     0.3568 
+    "continuous"     "D3-TM"       52      0.1944     1.0755 
+    "continuous"     "D3-D2"       52     0.13275    0.81474 
+
+       model        bins    D2_RMSE_dB    D3_RMSE_dB    D2_RMSE_deg    D3_RMSE_deg    D3_vs_D2_RMSE_dB    D3_vs_D2_RMSE_deg
+    ____________    ____    __________    __________    ___________    ___________    ________________    _________________
+
+    "uniform"        52       0.26715      0.27192        0.8077         0.89967          0.063834              0.4066     
+    "three"          52      0.082795      0.14594        0.4464         0.76744           0.11615             0.72949     
+    "ten"            52       0.23266      0.27773        1.5364          1.6902           0.14677             0.89114     
+    "continuous"     52       0.10547       0.1944        0.3568          1.0755           0.13275             0.81474     
+
+Ready: D:\work3\.slab_release_1dad68b02e\release\v0_work_tjp8vd1a\25_Layers\05_Results\Z01_100k\analysis\report.html
+vacuum: all 42 channels through 100000 steps match the Z01 SHA-256 values.
+Analyzing uniform at 100000 / 200000 / 400000 steps
+uniform: all 42 channels through 100000 steps match the Z01 SHA-256 values.
+      model      comparison    steps    bins    RMSE_dB     RMSE_deg
+    _________    __________    _____    ____    ________    ________
+
+    "uniform"     "D2-TM"      1e+05     52      0.26715     0.8077 
+    "uniform"     "D2-TM"      2e+05     52      0.12833     0.7193 
+    "uniform"     "D2-TM"      4e+05     52      0.11506    0.71882 
+    "uniform"     "D3-TM"      1e+05     52      0.27192    0.89967 
+    "uniform"     "D3-TM"      2e+05     52      0.14778    0.77043 
+    "uniform"     "D3-TM"      4e+05     52      0.13736    0.76222 
+    "uniform"     "D3-D2"      1e+05     52     0.063834     0.4066 
+    "uniform"     "D3-D2"      2e+05     52     0.063911     0.4048 
+    "uniform"     "D3-D2"      4e+05     52     0.063757    0.40472 
+
+Analyzing three at 100000 / 200000 / 400000 steps
+three: all 42 channels through 100000 steps match the Z01 SHA-256 values.
+     model     comparison    steps    bins    RMSE_dB     RMSE_deg
+    _______    __________    _____    ____    ________    ________
+
+    "three"     "D2-TM"      1e+05     52     0.082795     0.4464 
+    "three"     "D2-TM"      2e+05     52     0.069224    0.43539 
+    "three"     "D2-TM"      4e+05     52     0.069017    0.43561 
+    "three"     "D3-TM"      1e+05     52      0.14594    0.76744 
+    "three"     "D3-TM"      2e+05     52       0.1401    0.76425 
+    "three"     "D3-TM"      4e+05     52      0.14011    0.76435 
+    "three"     "D3-D2"      1e+05     52      0.11615    0.72949 
+    "three"     "D3-D2"      2e+05     52      0.11619    0.72727 
+    "three"     "D3-D2"      4e+05     52      0.11626    0.72721 
+
+Analyzing ten at 100000 / 200000 / 400000 steps
+ten: all 42 channels through 100000 steps match the Z01 SHA-256 values.
+    model    comparison    steps    bins    RMSE_dB     RMSE_deg
+    _____    __________    _____    ____    ________    ________
+
+    "ten"     "D2-TM"      1e+05     52      0.23266     1.5364 
+    "ten"     "D2-TM"      2e+05     52     0.074096    0.58071 
+    "ten"     "D2-TM"      4e+05     52     0.072987    0.57824 
+    "ten"     "D3-TM"      1e+05     52      0.27773     1.6902 
+    "ten"     "D3-TM"      2e+05     52      0.15353    0.88435 
+    "ten"     "D3-TM"      4e+05     52      0.15344    0.87968 
+    "ten"     "D3-D2"      1e+05     52      0.14677    0.89114 
+    "ten"     "D3-D2"      2e+05     52      0.13689    0.85547 
+    "ten"     "D3-D2"      4e+05     52      0.13667    0.85507 
+
+Analyzing continuous at 100000 / 200000 / 400000 steps
+continuous: all 42 channels through 100000 steps match the Z01 SHA-256 values.
+       model        comparison    steps    bins    RMSE_dB     RMSE_deg
+    ____________    __________    _____    ____    ________    ________
+
+    "continuous"     "D2-TM"      1e+05     52      0.10547     0.3568 
+    "continuous"     "D2-TM"      2e+05     52     0.049145    0.31508 
+    "continuous"     "D2-TM"      4e+05     52     0.047289    0.31465 
+    "continuous"     "D3-TM"      1e+05     52       0.1944     1.0755 
+    "continuous"     "D3-TM"      2e+05     52      0.17165     1.0705 
+    "continuous"     "D3-TM"      4e+05     52      0.17122     1.0692 
+    "continuous"     "D3-D2"      1e+05     52      0.13275    0.81474 
+    "continuous"     "D3-D2"      2e+05     52      0.13245    0.82153 
+    "continuous"     "D3-D2"      4e+05     52      0.13243    0.82155 
+
+PASS Z02_400k  D:\work3\.slab_release_1dad68b02e\release\v0_work_tjp8vd1a\26_Windows\05_Results\Z02_400k\analysis
+Report D:\work3\.slab_release_1dad68b02e\release\v0_work_tjp8vd1a\26_Windows\05_Results\Z02_400k\analysis\report.html [100000, 200000, 400000] 52 2200
+vacuum all 42 time series reproduce Z01, identical grid and material maps
+vacuum 400000 steps, mean Ne=0, elapsed=9631.0s. SHA256 and material grids OK
+uniform all 42 time series reproduce Z01, identical grid and material maps
+uniform 400000 steps, mean Ne=1.11e+19, elapsed=10521.0s. SHA256 and material grids OK
+   100000: 52 bins, 52 fixed, native FFT max delta 1.256e-15, TM 3.697e-10, 16 off-grid DFT checks 2.167e-14
+   200000: 104 bins, 52 fixed, native FFT max delta 1.226e-15, TM 3.697e-10, 16 off-grid DFT checks 4.63e-14
+   400000: 208 bins, 52 fixed, native FFT max delta 1.422e-15, TM 3.699e-10, 16 off-grid DFT checks 8.881e-14
+   PASS uniform all windows, phase, amplitude, trend counts and window changes
+three all 42 time series reproduce Z01, identical grid and material maps
+three 400000 steps, mean Ne=1.11e+19, elapsed=10517.4s. SHA256 and material grids OK
+   100000: 52 bins, 52 fixed, native FFT max delta 9.421e-16, TM 6.35e-10, 16 off-grid DFT checks 1.932e-14
+   200000: 104 bins, 52 fixed, native FFT max delta 1.337e-15, TM 6.409e-10, 16 off-grid DFT checks 5.331e-14
+   400000: 208 bins, 52 fixed, native FFT max delta 1.159e-15, TM 6.409e-10, 16 off-grid DFT checks 7.117e-14
+   PASS three all windows, phase, amplitude, trend counts and window changes
+ten all 42 time series reproduce Z01, identical grid and material maps
+ten 400000 steps, mean Ne=1.11e+19, elapsed=10560.9s. SHA256 and material grids OK
+   100000: 52 bins, 52 fixed, native FFT max delta 1.848e-15, TM 3.736e-10, 16 off-grid DFT checks 1.895e-14
+   200000: 104 bins, 52 fixed, native FFT max delta 1.266e-15, TM 3.746e-10, 16 off-grid DFT checks 3.786e-14
+   400000: 208 bins, 52 fixed, native FFT max delta 1.639e-15, TM 3.753e-10, 16 off-grid DFT checks 5.254e-14
+   PASS ten all windows, phase, amplitude, trend counts and window changes
+continuous all 42 time series reproduce Z01, identical grid and material maps
+continuous 400000 steps, mean Ne=1.11e+19, elapsed=10628.4s. SHA256 and material grids OK
+   100000: 52 bins, 52 fixed, native FFT max delta 1.46e-15, TM 3.648e-10, 16 off-grid DFT checks 1.506e-14
+   200000: 104 bins, 52 fixed, native FFT max delta 1.481e-15, TM 3.648e-10, 16 off-grid DFT checks 4.001e-14
+   400000: 208 bins, 52 fixed, native FFT max delta 1.256e-15, TM 3.648e-10, 16 off-grid DFT checks 3.731e-14
+   PASS continuous all windows, phase, amplitude, trend counts and window changes
+PASS Z02_400k complete
+Verified 8 files in the CUDA snapshot
+plasma steps max abs diff = 0
+plasma raw vs TXT max abs diff = 0
+plasma all 40 signals vs historical max abs = 7.66053886991358e-15
+vacuum steps max abs diff = 0
+vacuum raw vs TXT max abs diff = 0
+vacuum all 40 signals vs historical max abs = 2.8834470339223927e-14
+native GHz max abs diff = 2.842170943e-14
+D2 FFT vs MATLAB max abs diff = 9.420554752e-16
+D3 FFT vs MATLAB max abs diff = 8.455206652e-16
+TM fixed-point matrix vs historical theory routine max abs diff = 6.338365871e-10
+TM MATLAB vs E03 max abs diff = 4.531559934e-15
+amplitude_RMSE_dB [2D/TM, 3D/TM, 3D/2D] [0.08279457    0.14594390171 0.11615219558]
+Recomputed amplitude_RMSE_dB max abs diff = 2.969846591e-15
+phase_RMSE_deg [2D/TM, 3D/TM, 3D/2D] [0.44640208579 0.76744105597 0.72948964772]
+Recomputed phase_RMSE_deg max abs diff = 2.442490654e-15
+0.05GHz D3_75pct_dB max abs diff = 5.684341886e-14
+0.05GHz D3_full_dB max abs diff = 1.776356839e-14
+110GHz D3_75pct_dB max abs diff = 7.494005416e-15
+110GHz D3_full_dB max abs diff = 1.065814104e-14
+PASS: Case001_100k
+vacuum 100000 steps, mean Ne=0, elapsed=2407.2s. SHA256 and material grids OK
+   vs Case001 checkpoints max abs diff 0
+   vs Case001 aligned_BA max abs diff 4.940656458e-324
+three 100000 steps, mean Ne=1.11e+19, elapsed=2631.4s. SHA256 and material grids OK
+   vs Case001 checkpoints max abs diff 0
+   vs Case001 aligned_BA max abs diff 4.940656458e-324
+   RMSE [2D-TM,3D-TM,3D-2D] dB [0.08279457 0.1459439  0.1161522 ] deg [0.44640208 0.76744105 0.72948965]
+   D2 complex FFT max abs diff 9.420554752e-16
+   D3 complex FFT max abs diff 8.455206652e-16
+   aligned complex FFT max abs diff 8.950904183e-16
+   independently computed TM max abs diff 6.350374884e-10
+   2200 theory samples and direct two-channel DFT at six selected frequencies OK
+uniform 100000 steps, mean Ne=1.11e+19, elapsed=2632.1s. SHA256 and material grids OK
+   RMSE [2D-TM,3D-TM,3D-2D] dB [0.26714517 0.27192197 0.06383375] deg [0.80770433 0.89967355 0.40659901]
+   D2 complex FFT max abs diff 1.143044564e-15
+   D3 complex FFT max abs diff 1.256073967e-15
+   aligned complex FFT max abs diff 8.950904183e-16
+   independently computed TM max abs diff 3.696863555e-10
+   2200 theory samples and direct two-channel DFT at six selected frequencies OK
+ten 100000 steps, mean Ne=1.11e+19, elapsed=2631.8s. SHA256 and material grids OK
+   RMSE [2D-TM,3D-TM,3D-2D] dB [0.23265911 0.27772694 0.14677051] deg [1.53644873 1.69016215 0.89113549]
+   D2 complex FFT max abs diff 9.485749681e-16
+   D3 complex FFT max abs diff 8.671119018e-16
+   aligned complex FFT max abs diff 1.847779371e-15
+   independently computed TM max abs diff 3.73633194e-10
+   2200 theory samples and direct two-channel DFT at six selected frequencies OK
+continuous 100000 steps, mean Ne=1.11e+19, elapsed=2631.8s. SHA256 and material grids OK
+   RMSE [2D-TM,3D-TM,3D-2D] dB [0.1054653  0.19439788 0.13275385] deg [0.35679692 1.07550181 0.81474412]
+   D2 complex FFT max abs diff 1.200889813e-15
+   D3 complex FFT max abs diff 9.992007222e-16
+   aligned complex FFT max abs diff 1.460270398e-15
+   independently computed TM max abs diff 3.648117851e-10
+   2200 theory samples and direct two-channel DFT at six selected frequencies OK
+PASS Z01_100k complete
+Byte-identical CSVs for stages 24/25/26: [11, 38, 68]
+PASS v0 replay: 117 CSV files. Reports in D:\work3\.slab_release_1dad68b02e\release\v0_work_tjp8vd1a

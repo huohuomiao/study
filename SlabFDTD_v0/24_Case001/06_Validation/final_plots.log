@@ -1,0 +1,34 @@
+       pair       bins    amplitude_RMSE_dB    phase_RMSE_deg    max_abs_dB    max_abs_deg
+    __________    ____    _________________    ______________    __________    ___________
+
+    "2D vs TM"     52         0.082795             0.4464         0.29557        2.3743   
+    "3D vs TM"     52          0.14594            0.76744         0.30977        1.3758   
+    "3D vs 2D"     52          0.11615            0.72949         0.32132        3.1489   
+
+Max absolute change from historical E03 at native bins [dB 3D 2D TM, deg 3D 2D TM]
+   1.0e-12 *
+
+    0.0444    0.0497    0.0480    0.3411    0.4547    0.3695
+
+historical N=100000 dt=4.734848484848485e-15 df=2.112000 GHz valid=52/52
+       pair       bins    amplitude_RMSE_dB    phase_RMSE_deg    max_abs_dB    max_abs_deg
+    __________    ____    _________________    ______________    __________    ___________
+
+    "2D vs TM"     52         0.082795             0.4464         0.29557        2.3743   
+    "3D vs TM"     52          0.14594            0.76744         0.30977        1.3758   
+    "3D vs 2D"     52          0.11615            0.72949         0.32132        3.1489   
+
+Max absolute change from historical E03 at native bins [dB 3D 2D TM, deg 3D 2D TM]
+   1.0e-11 *
+
+    0.0544    0.0487    0.0048    0.2387    0.2501    0.0369
+
+Case001_100k N=100000 dt=4.734848484848485e-15 df=2.112000 GHz valid=52/52
+analyze_case001.m 0
+model_case001.m 0
+plot_case001.m 0
+run_case001.m 0
+theory_case001.m 0
+transmission_fuction_test.m 0
+verify_case001.m 0
+write_report.m 0

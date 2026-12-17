@@ -1,0 +1,27 @@
+vacuum all 42 time series reproduce Z01, identical grid and material maps
+vacuum 400000 steps, mean Ne=0, elapsed=9631.0s. SHA256 and material grids OK
+uniform all 42 time series reproduce Z01, identical grid and material maps
+uniform 400000 steps, mean Ne=1.11e+19, elapsed=10521.0s. SHA256 and material grids OK
+   100000: 52 bins, 52 fixed, native FFT max delta 1.256e-15, TM 3.697e-10, 16 off-grid DFT checks 2.167e-14
+   200000: 104 bins, 52 fixed, native FFT max delta 1.226e-15, TM 3.697e-10, 16 off-grid DFT checks 4.63e-14
+   400000: 208 bins, 52 fixed, native FFT max delta 1.422e-15, TM 3.699e-10, 16 off-grid DFT checks 8.881e-14
+   PASS uniform all windows, phase, amplitude, trend counts and window changes
+three all 42 time series reproduce Z01, identical grid and material maps
+three 400000 steps, mean Ne=1.11e+19, elapsed=10517.4s. SHA256 and material grids OK
+   100000: 52 bins, 52 fixed, native FFT max delta 9.421e-16, TM 6.35e-10, 16 off-grid DFT checks 1.932e-14
+   200000: 104 bins, 52 fixed, native FFT max delta 1.337e-15, TM 6.409e-10, 16 off-grid DFT checks 5.331e-14
+   400000: 208 bins, 52 fixed, native FFT max delta 1.159e-15, TM 6.409e-10, 16 off-grid DFT checks 7.117e-14
+   PASS three all windows, phase, amplitude, trend counts and window changes
+ten all 42 time series reproduce Z01, identical grid and material maps
+ten 400000 steps, mean Ne=1.11e+19, elapsed=10560.9s. SHA256 and material grids OK
+   100000: 52 bins, 52 fixed, native FFT max delta 1.848e-15, TM 3.736e-10, 16 off-grid DFT checks 1.895e-14
+   200000: 104 bins, 52 fixed, native FFT max delta 1.266e-15, TM 3.746e-10, 16 off-grid DFT checks 3.786e-14
+   400000: 208 bins, 52 fixed, native FFT max delta 1.639e-15, TM 3.753e-10, 16 off-grid DFT checks 5.254e-14
+   PASS ten all windows, phase, amplitude, trend counts and window changes
+continuous all 42 time series reproduce Z01, identical grid and material maps
+continuous 400000 steps, mean Ne=1.11e+19, elapsed=10628.4s. SHA256 and material grids OK
+   100000: 52 bins, 52 fixed, native FFT max delta 1.46e-15, TM 3.648e-10, 16 off-grid DFT checks 1.506e-14
+   200000: 104 bins, 52 fixed, native FFT max delta 1.481e-15, TM 3.648e-10, 16 off-grid DFT checks 4.001e-14
+   400000: 208 bins, 52 fixed, native FFT max delta 1.256e-15, TM 3.648e-10, 16 off-grid DFT checks 3.731e-14
+   PASS continuous all windows, phase, amplitude, trend counts and window changes
+PASS Z02_400k complete

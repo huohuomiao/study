@@ -1,0 +1,34 @@
+vacuum 100000 steps, mean Ne=0, elapsed=2407.2s. SHA256 and material grids OK
+   vs Case001 checkpoints max abs diff 0
+   vs Case001 aligned_BA max abs diff 4.940656458e-324
+three 100000 steps, mean Ne=1.11e+19, elapsed=2631.4s. SHA256 and material grids OK
+   vs Case001 checkpoints max abs diff 0
+   vs Case001 aligned_BA max abs diff 4.940656458e-324
+   RMSE [2D-TM,3D-TM,3D-2D] dB [0.08279457 0.1459439  0.1161522 ] deg [0.44640208 0.76744105 0.72948965]
+   D2 complex FFT max abs diff 9.420554752e-16
+   D3 complex FFT max abs diff 8.455206652e-16
+   aligned complex FFT max abs diff 8.950904183e-16
+   independently computed TM max abs diff 6.350374884e-10
+   2200 theory samples and direct two-channel DFT at six selected frequencies OK
+uniform 100000 steps, mean Ne=1.11e+19, elapsed=2632.1s. SHA256 and material grids OK
+   RMSE [2D-TM,3D-TM,3D-2D] dB [0.26714517 0.27192197 0.06383375] deg [0.80770433 0.89967355 0.40659901]
+   D2 complex FFT max abs diff 1.143044564e-15
+   D3 complex FFT max abs diff 1.256073967e-15
+   aligned complex FFT max abs diff 8.950904183e-16
+   independently computed TM max abs diff 3.696863555e-10
+   2200 theory samples and direct two-channel DFT at six selected frequencies OK
+ten 100000 steps, mean Ne=1.11e+19, elapsed=2631.8s. SHA256 and material grids OK
+   RMSE [2D-TM,3D-TM,3D-2D] dB [0.23265911 0.27772694 0.14677051] deg [1.53644873 1.69016215 0.89113549]
+   D2 complex FFT max abs diff 9.485749681e-16
+   D3 complex FFT max abs diff 8.671119018e-16
+   aligned complex FFT max abs diff 1.847779371e-15
+   independently computed TM max abs diff 3.73633194e-10
+   2200 theory samples and direct two-channel DFT at six selected frequencies OK
+continuous 100000 steps, mean Ne=1.11e+19, elapsed=2631.8s. SHA256 and material grids OK
+   RMSE [2D-TM,3D-TM,3D-2D] dB [0.1054653  0.19439788 0.13275385] deg [0.35679692 1.07550181 0.81474412]
+   D2 complex FFT max abs diff 1.200889813e-15
+   D3 complex FFT max abs diff 9.992007222e-16
+   aligned complex FFT max abs diff 1.460270398e-15
+   independently computed TM max abs diff 3.648117851e-10
+   2200 theory samples and direct two-channel DFT at six selected frequencies OK
+PASS Z01_100k complete

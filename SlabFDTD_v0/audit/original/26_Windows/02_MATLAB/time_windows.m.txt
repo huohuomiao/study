@@ -1,0 +1,121 @@
+function R=time_windows(name,wanted)
+% Full run: time_windows('Z02_400k'). A named subset only updates its subfolders.
+% time_windows('replay') is a separate 25/50/100k regression on archived data.
+arguments
+    name (1,:) char = 'Z02_400k'
+    wanted = []
+end
+assert(~isempty(regexp(name,'^[a-zA-Z0-9_-]+$','once')));
+home=fileparts(fileparts(mfilename('fullpath')));
+old=fullfile(home,'00_Reference','Z01_100k');
+prior=jsondecode(fileread(fullfile(old,'batch.json')));
+replay=strcmp(name,'replay');
+if replay
+    folder=old;dest=fullfile(home,'06_Validation','replay');
+    N=[25000 50000 100000];
+    fprintf('OFFLINE SOFTWARE TEST ONLY. Archived records, not 400k results.\n');
+else
+    folder=fullfile(home,'05_Results',name);dest=fullfile(folder,'analysis');
+    cfg=jsondecode(fileread(fullfile(folder,'batch.json')));
+    N=[100000 200000 400000];
+    assert(strcmp(cfg.name,name) && cfg.steps==N(end) && isequal(cfg.sha256,prior.sha256) && ...
+        strcmp(cfg.vacuum_input,prior.vacuum_input) && isequal(cfg.models,prior.models),'New batch differs from reference configuration');
+end
+if ~isfolder(dest),mkdir(dest);end
+allkeys=["uniform","three","ten","continuous"];
+if isempty(wanted)
+    keys=allkeys;
+else
+    keys=reshape(string(wanted),1,[]);
+    assert(all(ismember(keys,allkeys)) && numel(unique(keys))==numel(keys));
+end
+V=scene(folder,old,'vacuum',replay);
+out=cell(numel(keys),1);
+for j=1:numel(keys)
+    k=char(keys(j));
+    fprintf('Analyzing %s at %d / %d / %d steps\n',k,N);
+    S=scene(folder,old,k,replay);
+    A=time_case(V,S,N,fullfile(old,'analysis',k));
+    assert(isequal(A.diagnostics.all_bins,round(floor(110e9*N(:)*S.dt))));
+    sub=fullfile(dest,k);
+    if ~isfolder(sub),mkdir(sub);end
+    files=["native","native_metrics","direct","theory","theory50","common","dense","metrics","changes","trends","diagnostics","legacy","endpoints","focus"];
+    for field=files
+        writetable(A.(field),fullfile(sub,field+".csv"));
+    end
+    save(fullfile(sub,'time_case.mat'),'A');
+    out{j}=A;
+    ix=A.metrics.grid=="common" & A.metrics.band=="all";
+    disp(A.metrics(ix,{'model','comparison','steps','bins','RMSE_dB','RMSE_deg'}));
+end
+R=struct('name',name,'N',N,'keys',keys,'cases',{out});
+if isequal(keys,allkeys)
+    for field=["metrics","changes","trends","diagnostics","legacy","endpoints","focus","common"]
+        parts=cellfun(@(a)a.(field),out,'UniformOutput',false);
+        t=vertcat(parts{:});
+        R.(field)=t;
+        writetable(t,fullfile(dest,field+".csv"));
+    end
+    q=R.metrics;
+    R.summary=q(q.grid=="common" & q.band=="all",:);
+    R.native=q(q.grid=="native" & q.band=="all",:);
+    R.dense=q(q.grid=="dense" & q.band=="all",:);
+    assert(all(R.summary.bins==floor(N(1)*V.dt*110e9)) && all(R.dense.bins==2200));
+    writetable(R.summary,fullfile(dest,'summary.csv'));
+    writetable(R.native,fullfile(dest,'native_summary.csv'));
+    writetable(R.dense,fullfile(dest,'dense_summary.csv'));
+    writetable(R.metrics(R.metrics.grid=="common" & R.metrics.band~="all",:),fullfile(dest,'bands.csv'));
+    save(fullfile(dest,'all_windows.mat'),'R');
+    if ~replay
+        check_old(R,old);
+        time_figures(R,dest);
+    end
+end
+fprintf('PASS %s  %s\n',name,dest);
+end
+
+function S=scene(folder,old,k,replay)
+ref=fullfile(old,k);
+r0=fullfile(ref,'Rcs');
+if ~replay
+    S=read_scene(folder,k);
+    run=fullfile(folder,k);
+    original=jsondecode(fileread(fullfile(ref,'status.json')));
+    assert(strcmp(original.exe_sha256,S.status.exe_sha256) && strcmp(original.input_sha256,S.status.input_sha256));
+    for file=["geometry.txt","d2_z.csv","slab_cells.csv","yee_z.csv"]
+        assert(isequal(bytes(fullfile(r0,file),inf),bytes(fullfile(run,'Rcs',file),inf)),'Grid or material table changed');
+    end
+    for file=["checkpoints.f64","aligned_BA.f64"]
+        prev=bytes(fullfile(r0,file),inf);
+        assert(isequal(prev,bytes(fullfile(run,'Rcs',file),numel(prev))),'100k prefix differs');
+    end
+    fprintf('%s: grid, material and all 40+2 channels at the first 100000 steps match the old record byte-for-byte.\n',k);
+    return
+end
+% Offline replay deliberately reads only raw, archived Z01 data.
+x=typecast(bytes(fullfile(r0,'checkpoints.f64'),inf),'double');
+x=reshape(x,40,[])';
+y=typecast(bytes(fullfile(r0,'aligned_BA.f64'),inf),'double');
+y=reshape(y,2,[])';
+fid=fopen(fullfile(r0,'geometry.txt'),'rt');a=textscan(fid,'%s%f');fclose(fid);
+g=cell2struct(num2cell(a{2}),a{1},1);
+S.key=k;S.dt=g.dt;S.dl=g.dl;S.geom=g;S.fields=1:41;
+S.path=fullfile(ref,'model.csv');S.model=read_profile(S.path);
+S.status=jsondecode(fileread(fullfile(ref,'status.json')));
+S.sig=[-x(:,5),x(:,13),y(:,1),-x(:,6),x(:,19),y(:,2)];
+end
+
+function x=bytes(p,n)
+fid=fopen(p,'rb');assert(fid>=0);x=fread(fid,n,'*uint8');fclose(fid);
+end
+
+function check_old(R,old)
+z=readtable(fullfile(old,'analysis','comparison.csv'));
+for k=R.keys
+    y=R.summary(R.summary.model==k & R.summary.steps==100000,:);
+    w=z(string(z.model)==k,:);
+    assert(isequal(y.comparison,["D2-TM";"D3-TM";"D3-D2"]));
+    ref=[w.D2_RMSE_dB w.D2_RMSE_deg; w.D3_RMSE_dB w.D3_RMSE_deg;w.D3_vs_D2_RMSE_dB w.D3_vs_D2_RMSE_deg];
+    assert(max(abs(ref-y{:,{'RMSE_dB','RMSE_deg'}}),[],'all')<1e-8,'100k summary changed');
+end
+end

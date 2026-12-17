@@ -1,0 +1,13 @@
+Case001 vacuum steps=100000 peak=3e+19 nu_Hz=2e+09
+2D plasma layers (grid k, one-based): 171:220 Ne=0, 221:270 Ne=0, 271:321 Ne=0
+D2 step 10000/100000
+D2 step 20000/100000
+D2 step 30000/100000
+D2 step 40000/100000
+D2 step 50000/100000
+D2 step 60000/100000
+D2 step 70000/100000
+D2 step 80000/100000
+D2 step 90000/100000
+D2 step 100000/100000
+exit=0

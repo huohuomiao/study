@@ -1,0 +1,36 @@
+WARNING: Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information. 
+Case001 plasma steps=100 peak=1.5e+19 nu_Hz=1.25e+09 
+CUDA context initialized GPU memory: used 1077.50 MiB, free 7114.00 MiB, total 8191.50 MiB 
+Material k=150:250,251:350,351:451; Ne=1.5e+19 1.5e+18 1.5e+17 
+UPML coefficients initialized. 
+2D plasma layers (grid k, one-based): 171:220 Ne=1.5e+19, 221:270 Ne=1.5e+18, 271:321 Ne=1.5e+17 
+2D/3D plasma z alignment: 2D [171,321] + Z0=-79 -> 3D [92,242] 
+ex UPML=2797344 plasma=13635300 
+ey UPML=2797344 plasma=13635300 
+ez UPML=2797344 plasma=13590000 
+hx UPML=3012552 plasma=13635300 
+hy UPML=3012552 plasma=13635300 
+hz UPML=3012552 plasma=13680751 
+Before stepping GPU memory: used 5713.50 MiB, free 2478.00 MiB, total 8191.50 MiB 
+READY tmax=100 
+Time step 100/100 elapsed_s=2.61577 
+After stepping GPU memory: used 5713.50 MiB, free 2478.00 MiB, total 8191.50 MiB 
+Wall time: 4.372111 s 
+Case001 vacuum steps=100 peak=1.5e+19 nu_Hz=1.25e+09 
+CUDA context initialized GPU memory: used 1077.50 MiB, free 7114.00 MiB, total 8191.50 MiB 
+Material k=150:250,251:350,351:451; Ne=0 0 0 
+UPML coefficients initialized. 
+2D plasma layers (grid k, one-based): 171:220 Ne=0, 221:270 Ne=0, 271:321 Ne=0 
+2D/3D plasma z alignment: 2D [171,321] + Z0=-79 -> 3D [92,242] 
+ex UPML=2797344 plasma=0 
+ey UPML=2797344 plasma=0 
+ez UPML=2797344 plasma=0 
+hx UPML=3012552 plasma=0 
+hy UPML=3012552 plasma=0 
+hz UPML=3012552 plasma=0 
+Before stepping GPU memory: used 4753.50 MiB, free 3438.00 MiB, total 8191.50 MiB 
+READY tmax=100 
+Time step 100/100 elapsed_s=2.40193 
+After stepping GPU memory: used 4753.50 MiB, free 3438.00 MiB, total 8191.50 MiB 
+Wall time: 3.803087 s 
+Short test only. No transmission metric for 100 steps.

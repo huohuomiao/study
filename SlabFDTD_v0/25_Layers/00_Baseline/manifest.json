@@ -1,0 +1,46 @@
+[
+  {
+    "path": "D:\\work3\\24二维投影三维验证\\05_Results\\Case001_100k\\verified_code.zip",
+    "sha256": "f9ffc749fbe586fd01a13074dd5b017223d8d911a0845ad3318db491eddd5033"
+  },
+  {
+    "path": "D:\\work3\\24二维投影三维验证\\02_MATLAB\\transmission_fuction_test.m",
+    "sha256": "454478d286444a576c9e5d65b5c313adfdd4925b12c6205d4e1e468f1e1c2775"
+  },
+  {
+    "path": "D:\\work3\\24二维投影三维验证\\02_MATLAB\\theory_case001.m",
+    "sha256": "a3ab601bd40c894a68a66d3c8acabc7c5e18970ddcf8fc3e3667274a2cef698c"
+  },
+  {
+    "path": "D:\\work3\\24二维投影三维验证\\05_Results\\Case001_100k\\analysis\\transmission.csv",
+    "sha256": "4a8d0fd0dbb25c5f9986ea1daab2d4c388fed7f47ee9f5200d217460a935b3f8"
+  },
+  {
+    "path": "D:\\work3\\24二维投影三维验证\\05_Results\\Case001_100k\\analysis\\metrics.csv",
+    "sha256": "1adb1b509baa11db606ef8296852e108ea9e7a1ade8e281a00fd3a8bd03f271d"
+  },
+  {
+    "path": "D:\\work3\\24二维投影三维验证\\05_Results\\Case001_100k\\source_hashes.csv",
+    "sha256": "2ac0ef9b1ffe7399931a51876d2beab08408a8cdc9a73ded65cbc0d879e4768a"
+  },
+  {
+    "path": "D:\\work3\\24二维投影三维验证\\01_CUDA\\TF23D.exe",
+    "sha256": "e2dcde076500a69617b0025f2cad4a960e8657f3b2da61ac67707c8452a721df"
+  },
+  {
+    "path": "D:\\work3\\24二维投影三维验证\\05_Results\\Case001_100k\\plasma\\Rcs\\checkpoints.f64",
+    "sha256": "7980609845c929777a89297df2d08aa7ad6492478ca3a7aba54ca089c7aa47ef"
+  },
+  {
+    "path": "D:\\work3\\24二维投影三维验证\\05_Results\\Case001_100k\\plasma\\status.json",
+    "sha256": "06b522199da1d85a95dced62489fe6f7cd3d9a70a825416541486627e939ca47"
+  },
+  {
+    "path": "D:\\work3\\24二维投影三维验证\\05_Results\\Case001_100k\\vacuum\\Rcs\\checkpoints.f64",
+    "sha256": "67dc8c3d2f34f445d155259ac567434949b6049d04a35469a3d53368bf359c76"
+  },
+  {
+    "path": "D:\\work3\\24二维投影三维验证\\05_Results\\Case001_100k\\vacuum\\status.json",
+    "sha256": "2aad2ad4a1354a683a3fd9cb15cf96dfed1781e3f710ab13e5379d318c77c671"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "report": "index.html",
+    "title": "SlabFDTD v0 · 等离子体透射验证",
+    "links": 19,
+    "missing": [],
+    "rows": 4,
+    "paths": 0,
+    "images": 0
+  },
+  {
+    "report": "24_Case001/05_Results/Case001_100k/analysis/report.html",
+    "title": "三层等离子体 · 透射验证",
+    "links": 13,
+    "missing": [],
+    "rows": 62,
+    "paths": 5,
+    "images": 2
+  },
+  {
+    "report": "25_Layers/05_Results/Z01_100k/analysis/report.html",
+    "title": "分层等离子体 · 二维与三维透射验证",
+    "links": 27,
+    "missing": [],
+    "rows": 76,
+    "paths": 5,
+    "images": 6
+  },
+  {
+    "report": "26_Windows/05_Results/Z02_400k/analysis/report.html",
+    "title": "等离子体透射系数 · 观测时长与理论误差",
+    "links": 18,
+    "missing": [],
+    "rows": 11,
+    "paths": 10,
+    "images": 0
+  },
+  {
+    "report": "24_Case001/06_Validation/E03_replay/analysis/report.html",
+    "title": "三层等离子体 · 透射验证",
+    "links": 13,
+    "missing": [],
+    "rows": 62,
+    "paths": 5,
+    "images": 2
+  }
+]

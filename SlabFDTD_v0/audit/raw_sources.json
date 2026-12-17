@@ -1,0 +1,262 @@
+{
+  "24_Case001/05_Results/Case001_100k/vacuum/Rcs/checkpoints.f64": {
+    "source": "24二维投影三维验证/05_Results/Case001_100k/vacuum/Rcs/checkpoints.f64",
+    "bytes": 32000000,
+    "sha256": "67dc8c3d2f34f445d155259ac567434949b6049d04a35469a3d53368bf359c76"
+  },
+  "24_Case001/05_Results/Case001_100k/vacuum/Rcs/probe_data.txt": {
+    "source": "24二维投影三维验证/05_Results/Case001_100k/vacuum/Rcs/probe_data.txt",
+    "bytes": 102572379,
+    "sha256": "4711de5edab49e1237812ca4896994d21c7826287bc0a0a0eda6f41c530b5e9a"
+  },
+  "24_Case001/05_Results/Case001_100k/plasma/Rcs/checkpoints.f64": {
+    "source": "24二维投影三维验证/05_Results/Case001_100k/plasma/Rcs/checkpoints.f64",
+    "bytes": 32000000,
+    "sha256": "7980609845c929777a89297df2d08aa7ad6492478ca3a7aba54ca089c7aa47ef"
+  },
+  "24_Case001/05_Results/Case001_100k/plasma/Rcs/probe_data.txt": {
+    "source": "24二维投影三维验证/05_Results/Case001_100k/plasma/Rcs/probe_data.txt",
+    "bytes": 101569370,
+    "sha256": "9384870f63a5d58dfc11ef5714ce7a9c5e96e0cf9f1a482f1d0da9423d594fd8"
+  },
+  "24_Case001/05_Results/Case001_100k/coord_check/vacuum/Rcs/aligned.csv": {
+    "source": "24二维投影三维验证/05_Results/Case001_100k/coord_check/vacuum/Rcs/aligned.csv",
+    "bytes": 18836141,
+    "sha256": "e4eeef8d805670b643dccf7a3371b22aac1a032279bfa44813eab435c70bbb6e"
+  },
+  "24_Case001/05_Results/Case001_100k/coord_check/plasma/Rcs/aligned.csv": {
+    "source": "24二维投影三维验证/05_Results/Case001_100k/coord_check/plasma/Rcs/aligned.csv",
+    "bytes": 18127796,
+    "sha256": "58524490aefc1c942055178cf4d99a57523430d278670c1f0bd362c96cf2b451"
+  },
+  "24_Case001/00_Original/MATLAB/plmsa.mat": {
+    "source": "24二维投影三维验证/00_Original/MATLAB/plmsa.mat",
+    "bytes": 4114351,
+    "sha256": "b981ef969ee777e79ceb591cc59a7bc7d41548a3b75872bd3a8609a813fdc62b"
+  },
+  "24_Case001/00_Original/MATLAB/probe_data 无等离子体.txt": {
+    "source": "24二维投影三维验证/00_Original/MATLAB/probe_data 无等离子体.txt",
+    "bytes": 102571982,
+    "sha256": "b3bd041a357a160dbd8b6ac3a3bb1b9b655f8356248504d08b0e9a5fb5e12eb7"
+  },
+  "24_Case001/00_Original/MATLAB/probe_data等离子体(1).txt": {
+    "source": "24二维投影三维验证/00_Original/MATLAB/probe_data等离子体(1).txt",
+    "bytes": 101570294,
+    "sha256": "312807c2f9497d0207c46483df2f2e6837eb0c46103396f1f7c1deabf7c84ee5"
+  },
+  "24_Case001/00_Original/MATLAB/v.mat": {
+    "source": "24二维投影三维验证/00_Original/MATLAB/v.mat",
+    "bytes": 3958512,
+    "sha256": "8ad0b5973df77fc7f9fd7101c737002930a8057ee2e69bd9d712316d85d4ba94"
+  },
+  "25_Layers/00_Baseline/plasma_checkpoints.f64": {
+    "source": "25统一分层透射验证/00_Baseline/plasma_checkpoints.f64",
+    "bytes": 32000000,
+    "sha256": "7980609845c929777a89297df2d08aa7ad6492478ca3a7aba54ca089c7aa47ef"
+  },
+  "25_Layers/00_Baseline/vacuum_checkpoints.f64": {
+    "source": "25统一分层透射验证/00_Baseline/vacuum_checkpoints.f64",
+    "bytes": 32000000,
+    "sha256": "67dc8c3d2f34f445d155259ac567434949b6049d04a35469a3d53368bf359c76"
+  },
+  "25_Layers/05_Results/Z01_100k/vacuum/Rcs/aligned_BA.f64": {
+    "source": "25统一分层透射验证/05_Results/Z01_100k/vacuum/Rcs/aligned_BA.f64",
+    "bytes": 1600000,
+    "sha256": "755b8f48040ccabbac10e15c6bc8a81600b4a41af175ec57e0c0d63745a52f50"
+  },
+  "25_Layers/05_Results/Z01_100k/vacuum/Rcs/checkpoints.f64": {
+    "source": "25统一分层透射验证/05_Results/Z01_100k/vacuum/Rcs/checkpoints.f64",
+    "bytes": 32000000,
+    "sha256": "67dc8c3d2f34f445d155259ac567434949b6049d04a35469a3d53368bf359c76"
+  },
+  "25_Layers/05_Results/Z01_100k/vacuum/Rcs/probe_data.txt": {
+    "source": "25统一分层透射验证/05_Results/Z01_100k/vacuum/Rcs/probe_data.txt",
+    "bytes": 102572379,
+    "sha256": "4711de5edab49e1237812ca4896994d21c7826287bc0a0a0eda6f41c530b5e9a"
+  },
+  "25_Layers/05_Results/Z01_100k/uniform/Rcs/aligned_BA.f64": {
+    "source": "25统一分层透射验证/05_Results/Z01_100k/uniform/Rcs/aligned_BA.f64",
+    "bytes": 1600000,
+    "sha256": "ba44eea42addd09c577d9b68d8305df74eaec5920d52ecba3a186f6de751801f"
+  },
+  "25_Layers/05_Results/Z01_100k/uniform/Rcs/checkpoints.f64": {
+    "source": "25统一分层透射验证/05_Results/Z01_100k/uniform/Rcs/checkpoints.f64",
+    "bytes": 32000000,
+    "sha256": "3c26d1ebe826759fadb4d6e64c0d95f6ba4dae6e1658556c57c210e0f21eb559"
+  },
+  "25_Layers/05_Results/Z01_100k/uniform/Rcs/probe_data.txt": {
+    "source": "25统一分层透射验证/05_Results/Z01_100k/uniform/Rcs/probe_data.txt",
+    "bytes": 102027892,
+    "sha256": "3f7285d061c8879cef88a5a1893ccfcd6523400293c6c04ab9282ebd7e15bd0d"
+  },
+  "25_Layers/05_Results/Z01_100k/three/Rcs/aligned_BA.f64": {
+    "source": "25统一分层透射验证/05_Results/Z01_100k/three/Rcs/aligned_BA.f64",
+    "bytes": 1600000,
+    "sha256": "f90ee95e4d8e96c6354b953f07745fb88aa144c8eca61a4c5d9c5ea192af983e"
+  },
+  "25_Layers/05_Results/Z01_100k/three/Rcs/checkpoints.f64": {
+    "source": "25统一分层透射验证/05_Results/Z01_100k/three/Rcs/checkpoints.f64",
+    "bytes": 32000000,
+    "sha256": "7980609845c929777a89297df2d08aa7ad6492478ca3a7aba54ca089c7aa47ef"
+  },
+  "25_Layers/05_Results/Z01_100k/three/Rcs/probe_data.txt": {
+    "source": "25统一分层透射验证/05_Results/Z01_100k/three/Rcs/probe_data.txt",
+    "bytes": 101569370,
+    "sha256": "9384870f63a5d58dfc11ef5714ce7a9c5e96e0cf9f1a482f1d0da9423d594fd8"
+  },
+  "25_Layers/05_Results/Z01_100k/ten/Rcs/aligned_BA.f64": {
+    "source": "25统一分层透射验证/05_Results/Z01_100k/ten/Rcs/aligned_BA.f64",
+    "bytes": 1600000,
+    "sha256": "5ec754cc736436d095dd15fb1a62168ee41013217ee6b3ab36ee0efe27966af3"
+  },
+  "25_Layers/05_Results/Z01_100k/ten/Rcs/checkpoints.f64": {
+    "source": "25统一分层透射验证/05_Results/Z01_100k/ten/Rcs/checkpoints.f64",
+    "bytes": 32000000,
+    "sha256": "73715ea44ab67c911bd11bc6ae40a6063ec84db3ea49d5a639477458dde01673"
+  },
+  "25_Layers/05_Results/Z01_100k/ten/Rcs/probe_data.txt": {
+    "source": "25统一分层透射验证/05_Results/Z01_100k/ten/Rcs/probe_data.txt",
+    "bytes": 101288136,
+    "sha256": "7f07bd46c5a3eeb4e34c601f7c6e5d04178ee92bc7f49fb9f9c25f44d65457e2"
+  },
+  "25_Layers/05_Results/Z01_100k/continuous/Rcs/aligned_BA.f64": {
+    "source": "25统一分层透射验证/05_Results/Z01_100k/continuous/Rcs/aligned_BA.f64",
+    "bytes": 1600000,
+    "sha256": "72e3bd3b13c51848ced15fa3bbe309fc1484640fb400f31f8ef6e39a215d402f"
+  },
+  "25_Layers/05_Results/Z01_100k/continuous/Rcs/checkpoints.f64": {
+    "source": "25统一分层透射验证/05_Results/Z01_100k/continuous/Rcs/checkpoints.f64",
+    "bytes": 32000000,
+    "sha256": "7ebde246f6ac70903f9c121cfbaa6b3791ec50ce21290042a1ed7aaa632d2335"
+  },
+  "25_Layers/05_Results/Z01_100k/continuous/Rcs/probe_data.txt": {
+    "source": "25统一分层透射验证/05_Results/Z01_100k/continuous/Rcs/probe_data.txt",
+    "bytes": 101638978,
+    "sha256": "21e4408694fe2a13f3c88a1d73e14c5ac328f5b468a5f9cd61fd3bc7f7616db1"
+  },
+  "26_Windows/05_Results/Z02_400k/vacuum/Rcs/aligned_BA.f64": {
+    "source": "26时间收敛验证/05_Results/Z02_400k/vacuum/Rcs/aligned_BA.f64",
+    "bytes": 6400000,
+    "sha256": "81dea84097b36b64b4209bb15baf281f9774c45de4fb0c0d0445d54af655b66b"
+  },
+  "26_Windows/05_Results/Z02_400k/vacuum/Rcs/checkpoints.f64": {
+    "source": "26时间收敛验证/05_Results/Z02_400k/vacuum/Rcs/checkpoints.f64",
+    "bytes": 128000000,
+    "sha256": "806eb0b584bc256e6dbe72fb317d66b2a514c9c5b6d733beeee5cd57d3eab57d"
+  },
+  "26_Windows/05_Results/Z02_400k/vacuum/Rcs/probe_data.txt": {
+    "source": "26时间收敛验证/05_Results/Z02_400k/vacuum/Rcs/probe_data.txt",
+    "bytes": 422028099,
+    "sha256": "363ac8bf9de9c2c1c82ac986443d2f95631bb9c62b32652220bed5aabb28c771"
+  },
+  "26_Windows/05_Results/Z02_400k/uniform/Rcs/aligned_BA.f64": {
+    "source": "26时间收敛验证/05_Results/Z02_400k/uniform/Rcs/aligned_BA.f64",
+    "bytes": 6400000,
+    "sha256": "77ef6223fe0298d0e2779b606ef2dcd9d8344cf75b8cac242ece72b67f91bf44"
+  },
+  "26_Windows/05_Results/Z02_400k/uniform/Rcs/checkpoints.f64": {
+    "source": "26时间收敛验证/05_Results/Z02_400k/uniform/Rcs/checkpoints.f64",
+    "bytes": 128000000,
+    "sha256": "dc7c757d76b6b951fa40f2750c98bf405c0103e29b75a40e11df739b9185d990"
+  },
+  "26_Windows/05_Results/Z02_400k/uniform/Rcs/probe_data.txt": {
+    "source": "26时间收敛验证/05_Results/Z02_400k/uniform/Rcs/probe_data.txt",
+    "bytes": 421247848,
+    "sha256": "1b11a2a602a0905d7a779ff41ed24e420ea83e5f936dc7b154bf31bca6afbe5a"
+  },
+  "26_Windows/05_Results/Z02_400k/three/Rcs/aligned_BA.f64": {
+    "source": "26时间收敛验证/05_Results/Z02_400k/three/Rcs/aligned_BA.f64",
+    "bytes": 6400000,
+    "sha256": "4ce7da210941aa55ef6460ae227ff6680f32e58381f67c399fb00323cc075d2c"
+  },
+  "26_Windows/05_Results/Z02_400k/three/Rcs/checkpoints.f64": {
+    "source": "26时间收敛验证/05_Results/Z02_400k/three/Rcs/checkpoints.f64",
+    "bytes": 128000000,
+    "sha256": "6d9828cfd4aef3c41a30cd4619403d4f1c1cfe0aaa7bc80e8787968945c93839"
+  },
+  "26_Windows/05_Results/Z02_400k/three/Rcs/probe_data.txt": {
+    "source": "26时间收敛验证/05_Results/Z02_400k/three/Rcs/probe_data.txt",
+    "bytes": 421075716,
+    "sha256": "177f187c9ce6052433b36005ddc5ad965e93a17ff0890a7390067fd2d57a3f83"
+  },
+  "26_Windows/05_Results/Z02_400k/ten/Rcs/aligned_BA.f64": {
+    "source": "26时间收敛验证/05_Results/Z02_400k/ten/Rcs/aligned_BA.f64",
+    "bytes": 6400000,
+    "sha256": "5de3e7cfdcd3075bdbfa6b4e8dca3f1397a9ce98b561d666304c68d6d257f1d5"
+  },
+  "26_Windows/05_Results/Z02_400k/ten/Rcs/checkpoints.f64": {
+    "source": "26时间收敛验证/05_Results/Z02_400k/ten/Rcs/checkpoints.f64",
+    "bytes": 128000000,
+    "sha256": "eff4309fcfb5e062ddd19f5e2aef4d6c89fdd51390d2a7ea151f330c15cfcca4"
+  },
+  "26_Windows/05_Results/Z02_400k/ten/Rcs/probe_data.txt": {
+    "source": "26时间收敛验证/05_Results/Z02_400k/ten/Rcs/probe_data.txt",
+    "bytes": 420656235,
+    "sha256": "880cfe9e148b036874381197897161ec0de37c09402738b7a341a842c4729351"
+  },
+  "26_Windows/05_Results/Z02_400k/continuous/Rcs/aligned_BA.f64": {
+    "source": "26时间收敛验证/05_Results/Z02_400k/continuous/Rcs/aligned_BA.f64",
+    "bytes": 6400000,
+    "sha256": "3ee163690c8a8b6ce1c26f1dd2780547ed5905edcbbf6641fe76cea0959cf3bf"
+  },
+  "26_Windows/05_Results/Z02_400k/continuous/Rcs/checkpoints.f64": {
+    "source": "26时间收敛验证/05_Results/Z02_400k/continuous/Rcs/checkpoints.f64",
+    "bytes": 128000000,
+    "sha256": "7fd31d81af440079bdee27e96ba3628fbec9c0bd3bde4bcbb2afc9eaa817ae28"
+  },
+  "26_Windows/05_Results/Z02_400k/continuous/Rcs/probe_data.txt": {
+    "source": "26时间收敛验证/05_Results/Z02_400k/continuous/Rcs/probe_data.txt",
+    "bytes": 421153265,
+    "sha256": "d18e9e135bbf8b5148afcbf53531b236a8ab8c433f3784721884690f120f3392"
+  },
+  "26_Windows/00_Reference/Z01_100k/vacuum/Rcs/aligned_BA.f64": {
+    "source": "26时间收敛验证/00_Reference/Z01_100k/vacuum/Rcs/aligned_BA.f64",
+    "bytes": 1600000,
+    "sha256": "755b8f48040ccabbac10e15c6bc8a81600b4a41af175ec57e0c0d63745a52f50"
+  },
+  "26_Windows/00_Reference/Z01_100k/vacuum/Rcs/checkpoints.f64": {
+    "source": "26时间收敛验证/00_Reference/Z01_100k/vacuum/Rcs/checkpoints.f64",
+    "bytes": 32000000,
+    "sha256": "67dc8c3d2f34f445d155259ac567434949b6049d04a35469a3d53368bf359c76"
+  },
+  "26_Windows/00_Reference/Z01_100k/uniform/Rcs/aligned_BA.f64": {
+    "source": "26时间收敛验证/00_Reference/Z01_100k/uniform/Rcs/aligned_BA.f64",
+    "bytes": 1600000,
+    "sha256": "ba44eea42addd09c577d9b68d8305df74eaec5920d52ecba3a186f6de751801f"
+  },
+  "26_Windows/00_Reference/Z01_100k/uniform/Rcs/checkpoints.f64": {
+    "source": "26时间收敛验证/00_Reference/Z01_100k/uniform/Rcs/checkpoints.f64",
+    "bytes": 32000000,
+    "sha256": "3c26d1ebe826759fadb4d6e64c0d95f6ba4dae6e1658556c57c210e0f21eb559"
+  },
+  "26_Windows/00_Reference/Z01_100k/three/Rcs/aligned_BA.f64": {
+    "source": "26时间收敛验证/00_Reference/Z01_100k/three/Rcs/aligned_BA.f64",
+    "bytes": 1600000,
+    "sha256": "f90ee95e4d8e96c6354b953f07745fb88aa144c8eca61a4c5d9c5ea192af983e"
+  },
+  "26_Windows/00_Reference/Z01_100k/three/Rcs/checkpoints.f64": {
+    "source": "26时间收敛验证/00_Reference/Z01_100k/three/Rcs/checkpoints.f64",
+    "bytes": 32000000,
+    "sha256": "7980609845c929777a89297df2d08aa7ad6492478ca3a7aba54ca089c7aa47ef"
+  },
+  "26_Windows/00_Reference/Z01_100k/ten/Rcs/aligned_BA.f64": {
+    "source": "26时间收敛验证/00_Reference/Z01_100k/ten/Rcs/aligned_BA.f64",
+    "bytes": 1600000,
+    "sha256": "5ec754cc736436d095dd15fb1a62168ee41013217ee6b3ab36ee0efe27966af3"
+  },
+  "26_Windows/00_Reference/Z01_100k/ten/Rcs/checkpoints.f64": {
+    "source": "26时间收敛验证/00_Reference/Z01_100k/ten/Rcs/checkpoints.f64",
+    "bytes": 32000000,
+    "sha256": "73715ea44ab67c911bd11bc6ae40a6063ec84db3ea49d5a639477458dde01673"
+  },
+  "26_Windows/00_Reference/Z01_100k/continuous/Rcs/aligned_BA.f64": {
+    "source": "26时间收敛验证/00_Reference/Z01_100k/continuous/Rcs/aligned_BA.f64",
+    "bytes": 1600000,
+    "sha256": "72e3bd3b13c51848ced15fa3bbe309fc1484640fb400f31f8ef6e39a215d402f"
+  },
+  "26_Windows/00_Reference/Z01_100k/continuous/Rcs/checkpoints.f64": {
+    "source": "26时间收敛验证/00_Reference/Z01_100k/continuous/Rcs/checkpoints.f64",
+    "bytes": 32000000,
+    "sha256": "7ebde246f6ac70903f9c121cfbaa6b3791ec50ce21290042a1ed7aaa632d2335"
+  }
+}

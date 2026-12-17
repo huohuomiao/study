@@ -1,0 +1,4 @@
+layer_by_ascending_z,Ne_per_m3,collision_Hz,k2_Ey_first,k2_Ey_last,k3_Ex_first,k3_Ex_last,k3_Ez_first,k3_Ez_last
+1,1.5e+19,1250000000,171,220,92,141,91,141
+2,1.5e+18,1250000000,221,270,142,191,142,191
+3,1.5e+17,1250000000,271,321,192,242,192,241

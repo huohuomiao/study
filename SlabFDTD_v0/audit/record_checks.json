@@ -1,0 +1,16 @@
+{
+  "plasma": {
+    "Case001_40_sha256": "7980609845c929777a89297df2d08aa7ad6492478ca3a7aba54ca089c7aa47ef",
+    "Z01_key": "three",
+    "Z01_40_sha256": "7980609845c929777a89297df2d08aa7ad6492478ca3a7aba54ca089c7aa47ef",
+    "aligned_vs_24_text_max_delta": 0.0,
+    "aligned_vs_Z01_binary_max_delta": 5e-324
+  },
+  "vacuum": {
+    "Case001_40_sha256": "67dc8c3d2f34f445d155259ac567434949b6049d04a35469a3d53368bf359c76",
+    "Z01_key": "vacuum",
+    "Z01_40_sha256": "67dc8c3d2f34f445d155259ac567434949b6049d04a35469a3d53368bf359c76",
+    "aligned_vs_24_text_max_delta": 0.0,
+    "aligned_vs_Z01_binary_max_delta": 5e-324
+  }
+}

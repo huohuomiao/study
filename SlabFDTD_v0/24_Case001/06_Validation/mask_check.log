@@ -1,0 +1,12 @@
+            path: 'D:\work\twoup\11TETM\03feijunyun\CudaRuntime1\model_plasma\8\Model_obj.bin'
+           total: 218167208
+    plasma_count: 109082702
+      mismatches: 0
+
+analyze_case001.m 0
+model_case001.m 0
+plot_case001.m 0
+run_case001.m 0
+theory_case001.m 0
+transmission_fuction_test.m 0
+verify_case001.m 0

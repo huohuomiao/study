@@ -1,0 +1,32 @@
+[
+  {
+    "input": "wrong_header",
+    "exit": 2,
+    "message": "Invalid model.csv. Require cells,Ne_low_m3,Ne_high_m3,power,nu_Hz and 150 total cells.\r\n"
+  },
+  {
+    "input": "bad_total",
+    "exit": 2,
+    "message": "Invalid model.csv. Require cells,Ne_low_m3,Ne_high_m3,power,nu_Hz and 150 total cells.\r\n"
+  },
+  {
+    "input": "negative_ne",
+    "exit": 2,
+    "message": "Invalid model.csv. Require cells,Ne_low_m3,Ne_high_m3,power,nu_Hz and 150 total cells.\r\n"
+  },
+  {
+    "input": "invalid_nu",
+    "exit": 2,
+    "message": "Invalid model.csv. Require cells,Ne_low_m3,Ne_high_m3,power,nu_Hz and 150 total cells.\r\n"
+  },
+  {
+    "input": "fractional_cells",
+    "exit": 2,
+    "message": "Invalid model.csv. Require cells,Ne_low_m3,Ne_high_m3,power,nu_Hz and 150 total cells.\r\n"
+  },
+  {
+    "input": "invalid_power",
+    "exit": 2,
+    "message": "Invalid model.csv. Require cells,Ne_low_m3,Ne_high_m3,power,nu_Hz and 150 total cells.\r\n"
+  }
+]

@@ -1,0 +1,102 @@
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(517,5): warning MSB8029: 中间目录或输出目录无法驻留在临时目录下，因为这可能会导致增量生成出现问题。 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+  Compiling CUDA source file kernel.cu...
+  
+  C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474>"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.3\bin\nvcc.exe" -gencode=arch=compute_86,code=\"sm_86,compute_86\" --use-local-env -ccbin "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\bin\HostX86\x64" -x cu   -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.3\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.3\include"     --keep-dir x64\Release  -maxrregcount=0   --machine 64 --compile -cudart static    -DWIN32 -DWIN64 -DNDEBUG -D_CONSOLE -D_MBCS -Xcompiler "/EHsc /W3 /nologo /O2 /FS   /MD " -Xcompiler "/Fdx64\Release\vc142.pdb" -o C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\x64\Release\kernel.cu.obj "C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu" 
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.3/include\cuda.h(21758): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\func_set.cuh(1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\func_set.cuh(1395): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\func_set.cuh(2069): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\func_set.cuh(2868): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(730): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(1361): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.3/include\cuda.h(21758): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\func_set.cuh(1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\func_set.cuh(1395): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\func_set.cuh(2069): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\func_set.cuh(2868): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(730): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(1361): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+  device_functions.h is an internal header file and must not be used directly.  This file will be removed in a future CUDA release.  Please use cuda_runtime_api.h or cuda_runtime.h instead.
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(364): warning #177-D: variable "filenum" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        const int filenum = file_n_dx * file_n_dy * file_n_dz;
+                  ^
+  
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(388): warning #177-D: variable "Trt" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        double Trt = 1;
+               ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(391): warning #177-D: variable "PWflag" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        int PWflag = d2_PW_flag;
+            ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(392): warning #550-D: variable "WL" was set but never used [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        double WL = 0.0;
+               ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(412): warning #177-D: variable "CE" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        std::complex<double> CE, CH;
+                             ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(412): warning #177-D: variable "CH" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        std::complex<double> CE, CH;
+                                 ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(415): warning #177-D: variable "Mnum" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        int Mnum = 2;
+            ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(421): warning #177-D: variable "epsvm" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        double epsvm[2] = { 1, epsr_m };
+               ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(422): warning #177-D: variable "sigvm" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        double sigvm[2] = { 0, sig_m };
+               ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(423): warning #177-D: variable "muvm" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        double muvm[2] = { 1, mur_m };
+               ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(424): warning #177-D: variable "sigmvm" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        double sigmvm[2] = { 0, sigm_m };
+               ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(437): warning #177-D: variable "farfield_fre" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        const double farfield_fre = f0;
+                     ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(490): warning #177-D: variable "host_n" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        const int host_n = 1600;
+                  ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(504): warning #177-D: variable "ih" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        int ih = ie + 1;
+            ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(505): warning #177-D: variable "jh" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        int jh = je + 1;
+            ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(506): warning #177-D: variable "kh" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+        int kh = ke + 1;
+            ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(67): warning #177-D: function "readEnvFlag" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+    static bool readEnvFlag(const char* name, bool defaultValue = false) {
+                ^
+  
+C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\kernel.cu(271): warning #177-D: function "loadModelArrayWithCache" was declared but never referenced [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+    static bool loadModelArrayWithCache(const std::string& txtPath, const std::string& binPath,
+                ^
+  
+  kernel.cu
+  tmpxft_0000cfe0_00000000-7_kernel.cudafe1.cpp
+  device_functions.h is an internal header file and must not be used directly.  This file will be removed in a future CUDA release.  Please use cuda_runtime_api.h or cuda_runtime.h instead.
+    正在创建库 C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\x64\Release\CudaRuntime1.lib 和对象 C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\x64\Release\CudaRuntime1.exp
+LINK : warning LNK4098: 默认库“LIBCMT”与其他库的使用冲突；请使用 /NODEFAULTLIB:library [C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\CudaRuntime1.vcxproj]
+  LINK : 已指定 /LTCG，但不需要生成代码；从链接命令行中移除 /LTCG 以提高链接器性能
+  CudaRuntime1.vcxproj -> C:\Users\win10\AppData\Local\Temp\zlayer_20261217_103552_474\x64\Release\CudaRuntime1.exe

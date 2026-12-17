@@ -1,0 +1,32 @@
+0° 极化二维/三维分层等离子体透射系数分析
+投影关系：三维 global Ex=-二维 Ey，三维 Ez=二维 Ez；因此与理论 TM 比较。
+三维主分量：Ex；列 14=d3_before_ex，列 20=d3_after_ex；第 15 列是同点 Ey，不是层后 Ex。
+二维对应分量：列 6=d2_Ey(231,121)，列 4=d2_Ez(230,120)。
+归一化：FFT(plasma before Ex) / FFT(vacuum before Ex)。
+采样点数：100000
+dt：4.734848484848485e-15 s
+频率分辨率：2.112 GHz
+理论：TM，入射角 45 deg，三层 Ne=[3e19,3e18,3e17] m^-3，碰撞频率 2 GHz，总厚度 0.006813465 m。
+有效频点条件：真空参考频谱不低于峰值 -40 dB；有效点 52/52。
+幅度 RMSE：0.145943902 dB
+相位圆周误差 RMSE：0.767441056 deg
+二维 Ey / TM 理论：幅度 RMSE 0.08279457 dB，相位 RMSE 0.446402086 deg。
+三维 Ex / 二维 Ey：幅度 RMSE 0.116152196 dB，相位 RMSE 0.729489648 deg。
+二维探针逐样点核对（CUDA TXT vs MATLAB plmsa/v）：
+  a2aa1 (TXT 列 2)：plasma max|diff|=3.30180328e-11, relL2=1.28977534e-10；vacuum max|diff|=6.32366971e-13, relL2=3.21401287e-12。
+  a2aa2 (TXT 列 3)：plasma max|diff|=5.24632421e-11, relL2=4.27833274e-11；vacuum max|diff|=4.31928106e-13, relL2=2.64445061e-12。
+  a2aa3 (TXT 列 4)：plasma max|diff|=3.38765074e-05, relL2=0.000328357779；vacuum max|diff|=2.97654934e-12, relL2=1.45430164e-11。
+  a2aa4 (TXT 列 5)：plasma max|diff|=3.59736756e-05, relL2=7.94547032e-05；vacuum max|diff|=3.40523811e-12, relL2=1.74560224e-11。
+  a2ey1 (TXT 列 6)：plasma max|diff|=2.38778161e-05, relL2=0.000254895586；vacuum max|diff|=2.17386413e-12, relL2=1.53620933e-11。
+  a2ey2 (TXT 列 7)：plasma max|diff|=4.07463974e-05, relL2=9.8259217e-05；vacuum max|diff|=1.36404295e-12, relL2=1.32195759e-11。
+80-110 GHz 幅度 RMSE：0.0455246343 dB
+80-110 GHz 相位 RMSE：0.793907349 deg
+15-60 GHz 幅度 RMSE：0.195162112 dB
+15-60 GHz 相位 RMSE：0.683213365 deg
+Ex/Ez 幅度结果 RMSE：0.11284416 dB
+入射侧探针含反射干涉，plasma/free 最大幅度偏差：20.043573 dB；不能作为纯入射源。
+幅度图：D:\work\07方向实现\03二维实现\08分层等离子体\透射系数\三维0度极化_透射系数与理论对比.png
+相位图：D:\work\07方向实现\03二维实现\08分层等离子体\透射系数\三维0度极化_相位透射系数与理论对比.png
+CSV：D:\work\07方向实现\03二维实现\08分层等离子体\透射系数\三维0度极化_透射系数结果.csv
+二维探针核对 CSV：D:\work\07方向实现\03二维实现\08分层等离子体\透射系数\二维探针与MATLAB波形核对.csv
+MAT：D:\work\07方向实现\03二维实现\08分层等离子体\透射系数\三维0度极化_透射系数结果.mat

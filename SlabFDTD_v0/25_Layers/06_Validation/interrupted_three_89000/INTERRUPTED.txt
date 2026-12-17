@@ -1,0 +1,1 @@
+Interrupted by an app update at 01:23. No CUDA process or batch parent was left. The last checkpoint contains only 89000 probe records. Keep original status.json as recorded before interruption. Excluded from experiment metrics.

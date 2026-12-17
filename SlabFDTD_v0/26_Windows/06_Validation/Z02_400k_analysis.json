@@ -1,0 +1,10 @@
+{
+  "batch": "Z02_400k",
+  "requested": "2026-12-16T09:33:17.4897412+08:00",
+  "stage": "complete",
+  "changed": "2026-12-16T23:47:58.7054486+08:00",
+  "matlab_exit": 0,
+  "audit_exit": 0,
+  "html_exit": 0,
+  "report_sha256": "836EF5A82E67991D80C025195D525D8876D699C47C9FEFD3AA2142F29152A30E"
+}

@@ -1,0 +1,3 @@
+report SHA256 836EF5A82E67991D80C025195D525D8876D699C47C9FEFD3AA2142F29152A30E
+Chrome exit 0
+PASS / OK 8 rows / OK baseline / OK amplitude / OK frequency grid 0 / OK all bands, rows, largest change and peak under 0/0 / OK all bands, rows, largest change and peak under 0/1 / OK frequency grid 1 / OK all bands, rows, largest change and peak under 1/0 / OK all bands, rows, largest change and peak under 1/1 / OK first endpoint / OK upper endpoint / OK offline links / OK plot has 4 paths

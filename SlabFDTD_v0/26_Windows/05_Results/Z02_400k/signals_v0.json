@@ -1,0 +1,68 @@
+{
+  "format": "SLAB_V0_U64D6_LE",
+  "steps": 400000,
+  "channels": [
+    "B_D2_231",
+    "B_D3",
+    "B_D2_229p5",
+    "A_D2_231",
+    "A_D3",
+    "A_D2_229p5"
+  ],
+  "source_columns_1based": [
+    "-checkpoints[5]",
+    "checkpoints[13]",
+    "aligned_BA[1]",
+    "-checkpoints[6]",
+    "checkpoints[19]",
+    "aligned_BA[2]"
+  ],
+  "records": {
+    "vacuum": {
+      "sha256": "a1e72460ac27b1189ffc2c51cb5573c90b8c93ef80c0f16f8ff3327916354c3b",
+      "first100k": "af87f960b48bfaea41dba8cc201830f67503df28ac8c2c8eb8ed0aba9d6aaa13",
+      "inputs": {
+        "checkpoints.f64": "806EB0B584BC256E6DBE72FB317D66B2A514C9C5B6D733BEEEE5CD57D3EAB57D",
+        "aligned_BA.f64": "81DEA84097B36B64B4209BB15BAF281F9774C45DE4FB0C0D0445D54AF655B66B"
+      },
+      "packed_sha256": "962beb977bca32b73c15c9e8d5f7ce2e7256e6198715303247f38734d50f2ad0"
+    },
+    "uniform": {
+      "sha256": "c3e36de935a041fb288dbe4e7f0fedc12c4eaa01e2a802a83535d178b50c3600",
+      "first100k": "67067c36e3be9289d0f0b9037bc81255a50083fec9b2520d97dd7beb6d3b1469",
+      "inputs": {
+        "checkpoints.f64": "DC7C757D76B6B951FA40F2750C98BF405C0103E29B75A40E11DF739B9185D990",
+        "aligned_BA.f64": "77EF6223FE0298D0E2779B606EF2DCD9D8344CF75B8CAC242ECE72B67F91BF44"
+      },
+      "packed_sha256": "b184cece137e5c604f7e47dd2dee4dfa2b128aaf947ce7d43b6d6c63f9a76c40"
+    },
+    "three": {
+      "sha256": "7db6fbb2b0e49968ece3d2e142b31769208afa3f66f288ca474c7b9ecf730b76",
+      "first100k": "8341bc072a2c99794852080e00e6b683982b7f850278f22f68e8bf064e2711f4",
+      "inputs": {
+        "checkpoints.f64": "6D9828CFD4AEF3C41A30CD4619403D4F1C1CFE0AAA7BC80E8787968945C93839",
+        "aligned_BA.f64": "4CE7DA210941AA55EF6460AE227FF6680F32E58381F67C399FB00323CC075D2C"
+      },
+      "packed_sha256": "771e989f3477cb7afb4532e6f82ccb302ab1dd357311458e672a3979f88ca8f0"
+    },
+    "ten": {
+      "sha256": "28f89aa0f29a555524ce3cbafc429965cfc50b63b3e003158503d217b8678f2b",
+      "first100k": "d6de4a30756b642aa448c90ca643bb94b490914c9d28a528971169a1811ff9b3",
+      "inputs": {
+        "checkpoints.f64": "EFF4309FCFB5E062DDD19F5E2AEF4D6C89FDD51390D2A7EA151F330C15CFCCA4",
+        "aligned_BA.f64": "5DE3E7CFDCD3075BDBFA6B4E8DCA3F1397A9CE98B561D666304C68D6D257F1D5"
+      },
+      "packed_sha256": "f7fade0f1110e63a68e73fb0d28dd0dcca6fc50c06685311ece29949b186981e"
+    },
+    "continuous": {
+      "sha256": "69d1db1ee83321bb7d3cb8bd6cfc6ca6f0c3c982c1b7f9b8510afb306525b65a",
+      "first100k": "6d306acc1d1018316dc034ddc55ceaba3688e3aa28ae84f6c82eb2e4781d457b",
+      "inputs": {
+        "checkpoints.f64": "7FD31D81AF440079BDEE27E96BA3628FBEC9C0BD3BDE4BCBB2AFC9EAA817AE28",
+        "aligned_BA.f64": "3EE163690C8A8B6CE1C26F1DD2780547ED5905EDCBBF6641FE76CEA0959CF3BF"
+      },
+      "packed_sha256": "914e38f1343612275c4828151575e9428f9eab8083e13c4b2d8d189f531d0662"
+    }
+  },
+  "encoding": "6 first differences modulo 2^64 (zero left boundary), then store [channel][byte][step] in C order, least significant byte first. sha256/first100k refer to decoded six-column interleaved little-endian doubles."
+}

@@ -1,0 +1,38 @@
+vacuum start 2026-12-16T04:20:55.7638474+08:00 
+SLAB_V2 scene=vacuum steps=100 segments=2 max_cell_Ne=0 
+CUDA context initialized GPU memory: used 1077.50 MiB, free 7114.00 MiB, total 8191.50 MiB 
+UPML coefficients initialized. 
+2-D plasma k=171:321, cell-averaged Z table, vacuum=1 
+2D/3D plasma z alignment: 2D [171,321] + Z0=-79 -> 3D [92,242] 
+ex UPML=2797344 plasma=0 
+ey UPML=2797344 plasma=0 
+ez UPML=2797344 plasma=0 
+hx UPML=3012552 plasma=0 
+hy UPML=3012552 plasma=0 
+hz UPML=3012552 plasma=0 
+Before stepping GPU memory: used 4753.50 MiB, free 3438.00 MiB, total 8191.50 MiB 
+READY tmax=100 
+Time step 100/100 elapsed_s=2.41878 
+After stepping GPU memory: used 4753.50 MiB, free 3438.00 MiB, total 8191.50 MiB 
+Wall time: 3.985609 s 
+vacuum done 2026-12-16T04:21:00.1754404+08:00 
+example_variable_nu start 2026-12-16T04:21:00.1850793+08:00 
+SLAB_V2 scene=plasma steps=100 segments=2 max_cell_Ne=2e+19 
+CUDA context initialized GPU memory: used 1077.50 MiB, free 7114.00 MiB, total 8191.50 MiB 
+UPML coefficients initialized. 
+2-D plasma k=171:321, cell-averaged Z table, vacuum=0 
+2D/3D plasma z alignment: 2D [171,321] + Z0=-79 -> 3D [92,242] 
+ex UPML=2797344 plasma=13635300 
+ey UPML=2797344 plasma=13635300 
+ez UPML=2797344 plasma=13590000 
+hx UPML=3012552 plasma=13635300 
+hy UPML=3012552 plasma=13635300 
+hz UPML=3012552 plasma=13680751 
+Before stepping GPU memory: used 5713.50 MiB, free 2478.00 MiB, total 8191.50 MiB 
+READY tmax=100 
+Time step 100/100 elapsed_s=2.6363 
+After stepping GPU memory: used 5713.50 MiB, free 2478.00 MiB, total 8191.50 MiB 
+Wall time: 4.475640 s 
+example_variable_nu done 2026-12-16T04:21:05.0229871+08:00 
+Batch interface_smoke complete 
+Short test only. Model and data checks passed, no transmission estimate.

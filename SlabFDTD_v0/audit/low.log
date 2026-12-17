@@ -1,0 +1,5 @@
+PASS uniform low-frequency max numeric delta 2.7711166694643907e-13
+PASS three low-frequency max numeric delta 1.2079226507921703e-13
+PASS ten low-frequency max numeric delta 1.5930312624590215e-13
+PASS continuous low-frequency max numeric delta 2.262634524186069e-13
+PASS 1456 native rows, 144 peak rows, 456 low-frequency rows

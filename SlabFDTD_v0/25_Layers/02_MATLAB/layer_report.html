@@ -1,0 +1,155 @@
+<!doctype html><html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分层等离子体 · 二维与三维透射验证</title>
+<style>
+:root{--ink:#112e44;--sub:#476378;--teal:#007a70;--orange:#c54517;--bg:#edf3f6;--line:#d8e5ed}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,.top{max-width:1260px;padding:24px 40px;margin:auto}
+header{background:#0e2c43;color:white;border-bottom:4px solid #08a995}
+header small{color:#62d1c3;letter-spacing:1px;font-size:14px}
+h1{margin:4px 0 6px;font-size:30px}h2{font-size:20px;margin:0}
+h3{font-size:16px;margin:16px 0 2px}p{color:var(--sub);margin:6px 0 10px}header p{color:#cfe0ea}
+section{background:white;border:1px solid var(--line);border-radius:11px;padding:20px 25px;margin-bottom:16px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+small{color:var(--sub)}.scroll{overflow-x:auto}table{width:100%;white-space:nowrap;font-size:14px;border-collapse:collapse;margin:10px 0}
+th,td{text-align:right;padding:9px 10px;border-bottom:1px solid #dfe9ef}
+th{color:var(--sub);background:#eff5f7;font-weight:500}th:first-child,td:first-child{text-align:left}
+tbody tr:hover{background:#ecf8f5}tr.on{background:#fff2e9}
+#overview tr,#moreRows tr{cursor:pointer}#overview td:nth-child(4),#overview td:nth-child(6){font-weight:700;color:var(--orange)}
+a{color:#006c70;text-decoration:none;border-bottom:1px solid #abc8cf}a:hover{text-decoration:underline}
+button,select{cursor:pointer;padding:6px 12px;border-radius:6px;border:1px solid #b5cbd9;color:var(--sub);font:inherit;background:#fff}
+button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+button:hover{border-color:#008470}.controls,.links,.legend{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.links{gap:12px 25px}
+.legend{gap:10px 22px;justify-content:center;font-size:14px;margin-top:12px}
+.sw{width:24px;height:0;border-top:3px solid;vertical-align:middle;margin-right:6px;display:inline-block}
+svg{width:100%;display:block;overflow:visible;min-width:740px;cursor:crosshair}
+#read{border-radius:6px;background:#e9f5f3;padding:10px 15px;display:flex;gap:6px 21px;flex-wrap:wrap;font-size:14px}
+#read b{font-size:16px}input[type=range]{width:100%;accent-color:#007a70;margin:10px 0}
+summary{cursor:pointer;font-weight:600}img{display:block;width:100%}.figs{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:12px}
+.focus{background:#eaf4f8;border-left:4px solid #147390;padding:10px 16px;color:var(--ink);margin-top:10px}
+@media(max-width:760px){main,.top{padding:15px 9px}h1{font-size:24px}section{padding:14px 12px}table{font-size:13px}.figs{grid-template-columns:1fr}}
+</style>
+<header><div class="top"><small id="tag"></small><h1>分层等离子体的透射系数</h1><p id="meta"></p></div></header>
+<main>
+<section><div class="row"><h2>不同密度剖面的误差</h2><a href="comparison.csv">下载比较表 CSV</a></div>
+<p id="baseline"></p>
+<div class="scroll"><table><thead><tr><th>模型</th><th>点数</th><th>二维幅度<br>RMSE (dB)</th><th>三维幅度<br>RMSE (dB)</th><th>二维相位<br>RMSE (°)</th><th>三维相位<br>RMSE (°)</th><th>三维 − 二维<br>RMSE (dB)</th><th>三维 − 二维<br>RMSE (°)</th></tr></thead><tbody id="overview"></tbody></table></div>
+<p id="brief" class="focus"></p><small>表格中的二维与三维分别相对各自模型的 TM 理论。最后两列直接比较二维与三维。点击某行切换下方模型。</small>
+</section>
+<section>
+<div class="row"><div class="controls"><select id="model" aria-label="选择模型"></select><h2>逐频对比</h2></div>
+<div class="controls"><button id="amplitude">幅度</button><button id="phase">相位</button><button id="max2">二维最大误差</button><button id="max3">三维最大误差</button></div></div>
+<p id="profile"></p>
+<div class="legend"><span><i class="sw" style="border-color:#112e44"></i>TM 理论</span><span><i class="sw" style="border-color:#007a70;border-top-style:dashed"></i>二维 Ey</span><span><i class="sw" style="border-color:#cf4a1b"></i>三维 Ex</span></div>
+<div class="scroll"><svg id="chart" role="img" aria-label="透射曲线与相对理论的逐点误差" viewBox="0 0 1090 455"></svg></div>
+<div id="read"></div><input id="slider" type="range" step="1" min="0" aria-label="原生频点">
+<small>本图在原生频点之间用直线连接，细取点曲线见下方。移动鼠标或拖动滑块可读取频点。相位取主值，误差为复数比的辐角。幅度差为计算值减理论值。</small>
+<p class="links" id="individual"></p>
+<details><summary>展开当前模型的原生频点</summary>
+<div class="scroll"><table><thead><tr><th>GHz</th><th>理论 dB</th><th>二维 dB</th><th>三维 dB</th><th>二维偏差 dB</th><th>三维偏差 dB</th><th>二维偏差 °</th><th>三维偏差 °</th><th>纳入统计</th></tr></thead><tbody id="moreRows"></tbody></table></div></details>
+</section>
+<section><h2 id="bandTitle"></h2><div class="scroll"><table><thead><tr><th>实际频点 GHz</th><th>点数</th><th>二维 RMSE<br>dB</th><th>三维 RMSE<br>dB</th><th>二维 RMSE<br>°</th><th>三维 RMSE<br>°</th><th>三维时窗变化<br>最大值 dB</th><th>三维时窗变化<br>最大值 °</th></tr></thead><tbody id="bands"></tbody></table></div>
+<p id="grid"></p><small>按 10、30、60、90 GHz 分段。时窗变化取同一频率全记录和前 75% 记录的差值绝对值，单独检查截断的影响。</small></section>
+<section><h2 id="edgeTitle"></h2>
+<div class="scroll"><table><thead><tr><th>频率 GHz</th><th>理论 dB</th><th>二维 dB</th><th>三维 dB</th><th>二维偏差 dB</th><th>三维偏差 dB</th><th>全窗减 75% 窗<br>二维 dB</th><th>全窗减 75% 窗<br>三维 dB</th></tr></thead><tbody id="edges"></tbody></table></div>
+<small>由原始时域值在指定频率直接求和，不增加独立频点。50 MHz 的读数仅用于诊断。时窗敏感的频段仍需延长记录才能判断精度。</small></section>
+<section>
+<div class="row"><h2>低频对整体误差的影响</h2><a href="band_sensitivity.csv">分频段比较 CSV</a></div>
+<p id="bandSpan"></p>
+<div class="scroll"><table><thead><tr><th>模型</th><th>低于 10 GHz 占比<br>二维幅度平方误差</th><th>低于 10 GHz 占比<br>三维幅度平方误差</th><th>≥ 30 GHz<br>二维 RMSE dB</th><th>≥ 30 GHz<br>三维 RMSE dB</th><th>≥ 30 GHz<br>二维 RMSE °</th><th>≥ 30 GHz<br>三维 RMSE °</th></tr></thead><tbody id="bandSummary"></tbody></table></div>
+<small>占比为低于 10 GHz 的幅度误差平方和除以全部有效频点的幅度误差平方和。单列 30 GHz 以上的结果用于观察排序对频段的敏感性，首页仍统计全部有效频点。</small>
+</section>
+<section id="paired" hidden><div class="row"><h2>用十层近似连续梯度带来多大差异？</h2><a href="ten_vs_continuous.csv">两模型差值 CSV</a></div>
+<p>两者的每段平均电子密度相同。下表直接用十层的传输系数除以连续模型的传输系数，比较改变剖面对结果的影响。</p>
+<div class="scroll"><table><thead><tr><th>来源</th><th>幅度差 RMSE (dB)</th><th>相位差 RMSE (°)</th><th>最大幅度偏差 dB（GHz）</th><th>最大相位偏差 °（GHz）</th></tr></thead><tbody id="coarseSummary"></tbody></table></div>
+<small>最后两行比较仿真与理论所预测的变化量。此处的模型间差值与单一模型相对理论的误差分开列出。</small><div id="deltaImage"></div></section>
+<section><h2>原生频点之间的曲线</h2>
+<p>每隔 50 MHz 求一次理论值，并对同一组时域记录补零后求频谱，共 2200 个取样值。空心圆为三维原生 FFT 点。新增取样用于看清波形细节，无法弥补有限的记录时长，也不加入主统计。上方各模型数据链接可下载细取点表。</p>
+<a href="diagnostic_50MHz.png"><img src="diagnostic_50MHz.png" alt="50 MHz 间隔补充曲线"></a></section>
+<section><h2>剖面与曲线图</h2><p>模型按低 z 到高 z 输入，入射顺序与表格相反。点击图片查看大图，目录内另存可编辑 FIG。</p>
+<div class="figs"><a href="model_profiles.png"><img src="model_profiles.png" alt="各模型电子密度"></a><a href="transmission.png"><img src="transmission.png" alt="全部模型透射幅度"></a><a href="phase.png"><img src="phase.png" alt="全部模型透射相位"></a><a href="errors.png"><img src="errors.png" alt="带符号幅度和相位差"></a></div>
+</section>
+<section><h2>计算方法与数据</h2>
+<p>从高 k 射向低 k。A 记录入射侧总场与真空参考，B 记录透射场。二维、三维分别以 B 点等离子体场除以同位置真空场。理论去除等厚真空传播与横向射线相位。二维采用原始 j = 231，另存 j = 229.5 投影坐标的对照。</p>
+<p>三维真空参考谱相对峰值达到 −40 dB 的原生频点参与等权统计。这一门限只衡量参考谱信号强度。二维与三维的差异还包含传播、材料离散与探针坐标等因素。</p>
+<div class="links"><a href="all_metrics.csv">详细误差统计</a><a href="bands.csv">分频段误差</a><a href="diagnostics.csv">模型及尾波</a><a href="window.png">时窗变化图</a><a href="all_results.mat">复数数据 MAT</a></div></section>
+</main>
+<script>
+const data=__DATA__;
+const $=id=>document.getElementById(id),L=data.models;
+const names={uniform:'均匀',three:'三层',ten:'十层',continuous:'连续梯度'};
+const label=x=>Object.hasOwn(names,x.name)?names[x.name]:x.name;
+const f=(v,n=4)=>v==null?'—':Number(v).toFixed(n),cells=x=>x.map(v=>'<td>'+v+'</td>').join('');
+const pick=$('model'),sl=$('slider'),svg=$('chart');
+const escName=x=>label(x);
+let prim=L[0].p.filter(x=>x.valid),mode=0,cur=0,iModel=0,keys,unit;
+$('tag').textContent='CUDA FDTD  /  '+data.name+'     ·     45° 斜入射     ·     TM';
+$('meta').textContent=L.length+' 个模型　·　厚度 6.813465 mm　·　同一真空参考　·　每组 '+data.N.toLocaleString('zh-CN')+' 步　·　时窗 '+f(data.N*data.dt*1e9,6)+' ns';
+$('baseline').textContent='频率范围 '+f(prim[0].GHz,3)+'–'+f(prim.at(-1).GHz,3)+' GHz，原生频率间隔 '+f(1e-9/(data.N*data.dt),4)+' GHz。';
+pick.innerHTML=L.map((x,i)=>'<option value="'+i+'">'+escName(x)+'</option>').join('');
+$('overview').innerHTML=L.map((x,i)=>{let v=x.header;return '<tr data-i="'+i+'">'+cells([escName(x),v.bins,...[v.D2_RMSE_dB,v.D3_RMSE_dB,v.D2_RMSE_deg,v.D3_RMSE_deg,v.D3_vs_D2_RMSE_dB,v.D3_vs_D2_RMSE_deg].map(a=>f(a,5))])+'</tr>'}).join('');
+let largest=k=>L.reduce((a,b)=>a.header[k]>=b.header[k]?a:b);
+let worst=largest('D3_RMSE_dB'),ang=largest('D3_RMSE_deg');
+$('brief').textContent='本批次三维幅度 RMSE 最大的是'+label(worst)+'模型（'+f(worst.header.D3_RMSE_dB,5)+' dB），相位 RMSE 最大的是'+label(ang)+'模型（'+f(ang.header.D3_RMSE_deg,5)+'°）。';
+const bc=L[0].bandsensitivity;
+$('bandSpan').textContent='低于 10 GHz 的 '+bc.bins_lt10+' 个点占全部 '+bc.total_bins+' 个点的 '+f(100*bc.bins_lt10/bc.total_bins,1)+'%。表格末四列取 '+f(bc.first_ge30_GHz,3)+'–'+f(bc.last_GHz,3)+' GHz 的 '+bc.bins_ge30+' 个点。';
+$('bandSummary').innerHTML=L.map(x=>{const b=x.bandsensitivity;return '<tr>'+cells([label(x),f(b.D2_dB_sqerr_lt10_pct,1)+'%',f(b.D3_dB_sqerr_lt10_pct,1)+'%',f(b.D2_ge30_dB,5),f(b.D3_ge30_dB,5),f(b.D2_ge30_deg,5),f(b.D3_ge30_deg,5)])+'</tr>'}).join('');
+if(data.coarse?.length){
+ $('paired').hidden=false;
+ $('deltaImage').innerHTML='<p><a href="ten_vs_continuous_bands.csv">查看分频段的差值 CSV</a></p><a href="ten_vs_continuous.png"><img src="ten_vs_continuous.png" alt="十层与连续模型透射曲线对比"></a>';
+ $('coarseSummary').innerHTML=data.coarse.map((a,j)=>'<tr>'+cells([['理论','二维','三维','二维变化量 − 理论变化量','三维变化量 − 理论变化量'][j],f(a.RMSE_dB,5),f(a.RMSE_deg,5),f(a.signed_amp_dB)+'（'+f(a.max_amp_GHz,3)+'）',f(a.signed_phase_deg)+'（'+f(a.max_phase_GHz,3)+'）'])+'</tr>').join('');
+}
+function draw(){
+ const x=L[iModel],p=x.p;
+ keys=mode?['TM_deg','D2_deg','D3_deg','D2_minus_TM_deg','D3_minus_TM_deg']:['TM_dB','D2_dB','D3_dB','D2_minus_TM_dB','D3_minus_TM_dB'];unit=mode?'°':'dB';
+ $('amplitude').setAttribute('aria-pressed',!mode);$('phase').setAttribute('aria-pressed',!!mode);
+ const colors=['#112e44','#007a70','#cf4a1b'],X=t=>76+t/110*990;
+ let code='';
+ function line(x,y,ex,ey,c){return '<line x1="'+x+'" y1="'+y+'" x2="'+ex+'" y2="'+ey+'" stroke="'+c+'"/>'}
+ function text(x,y,t,a='end'){return '<text x="'+x+'" y="'+y+'" text-anchor="'+a+'" font-size="13" fill="#425d73">'+t+'</text>'}
+ function panel(series,top,height,bot){
+  let a=p.flatMap(pt=>series.map(k=>pt[k])),mn=Math.min(...a),mx=Math.max(...a),off=bot?0:(mn+mx)/2,span=bot?1.1*Math.max(.000001,Math.abs(mn),Math.abs(mx)):Math.max(.0001,(mx-mn)*.55);
+  const Y=v=>top+height*(1-(v-off)/span)/2;
+  code+=text(76,top-9,(bot?'计算值 − 理论':'透射系数')+'  ('+unit+')','start');
+  for(let i=-2;i<=2;i++){let v=off+span*i/2,y=Y(v);code+=line(76,y,1066,y,bot&&i===0?'#8da3b6':'#dce6ed')+text(67,y+4,f(v,span<.01?5:span<1?3:1))}
+  for(let i=0;i<=110;i+=10){code+=line(X(i),top,X(i),top+height,'#e3ebf0');if(bot)code+=text(X(i),top+height+19,i,'middle')}
+  series.forEach((key,j)=>{
+   let d='',last=null,idx=j+(bot?1:0);
+   for(let pt of p){let v=pt[key];d+=(last===null||!bot&&mode&&Math.abs(v-last)>180?'M':'L')+X(pt.GHz)+','+Y(v)+' ';last=v}
+   code+='<path d="'+d+'" fill="none" stroke="'+colors[idx]+'" stroke-width="'+(idx===0?3:1.8)+'" '+(idx===1?'stroke-dasharray="6,4"':'')+'/>';
+   if(idx===2)code+=p.map(q=>'<circle cx="'+X(q.GHz)+'" cy="'+Y(q[key])+'" r="2.7" stroke="'+colors[idx]+'" stroke-width="1.5" fill="white"/>').join('');
+  })
+ }
+ panel(keys.slice(0,3),25,210,false);panel(keys.slice(3),279,135,true);
+ svg.innerHTML=code+text(573,452,'频率 (GHz)','middle')+'<line id="cross" y1="25" y2="414" stroke="#243c51" stroke-dasharray="4,4"/>';
+ point(cur);
+}
+function point(i){
+ let pts=L[iModel].p;
+ cur=Math.max(0,Math.min(i,pts.length-1));sl.value=cur;let p=pts[cur],x=76+p.GHz/110*990;
+ $('cross').setAttribute('x1',x);$('cross').setAttribute('x2',x);
+ $('read').innerHTML='<b>'+f(p.GHz,3)+' GHz</b>'+keys.map((k,j)=>'<span>'+['理论','二维','三维','二维偏差','三维偏差'][j]+'　'+f(p[k],5)+' '+unit+'</span>').join('');
+ for(let r of $('moreRows').children)r.classList.toggle('on',Number(r.dataset.i)===cur);
+}
+function peak(j){let p=L[iModel].p;let k=keys[j];const best=p.filter(x=>x.valid).reduce((a,b)=>Math.abs(a[k])>=Math.abs(b[k])?a:b);point(p.indexOf(best))}
+function choose(i){
+ iModel=i;pick.value=i;const x=L[i],h=x.health;sl.max=x.p.length-1;
+ for(let r of $('overview').children)r.classList.toggle('on',+r.dataset.i===i);
+ $('profile').textContent='平均密度 '+x.mean.toExponential(4)+' m⁻³　·　碰撞频率 '+f(x.rate[0]/1e9,3)+(x.rate[0]===x.rate[1]?'':'–'+f(x.rate[1]/1e9,3))+' GHz　·　CUDA 150 格　·　'+(x.ramp?'连续剖面理论细分至 '+h.theory_slices+' 层':x.segments+' 段常密度剖面');
+ $('individual').innerHTML=[['transmission.csv','频点明细'],['frequency_diagnostic.csv','时窗诊断'],['diagnostic_50MHz.csv','50 MHz 间隔诊断'],['metrics.csv','坐标与误差'],['theory_convergence.csv','理论细分'],['result.mat','时域及频域 MAT']].map(row=>'<a href="'+x.name+'/'+row[0]+'">'+row[1]+'</a>').join('')+'<a href="../'+x.name+'/model.csv">计算输入</a>';
+ $('bandTitle').textContent=label(x)+'模型的分频段误差';
+ $('edgeTitle').textContent=label(x)+'模型的补充频点';
+ $('bands').innerHTML=[].concat(x.bands).map(b=>'<tr>'+cells([f(b.first_GHz,3)+'–'+f(b.last_GHz,3),b.bins,...[b.D2_RMSE_dB,b.D3_RMSE_dB,b.D2_RMSE_deg,b.D3_RMSE_deg,b.max_D3_window_dB,b.max_D3_window_deg].map(v=>f(v))])+'</tr>').join('');
+ $('grid').textContent=x.ramp?'150 格阶梯理论与细分理论的幅度 RMSE 为 '+f(x.metrics[8].RMSE_dB,6)+' dB，相位 RMSE 为 '+f(x.metrics[8].RMSE_deg,6)+'°。':'各分段边界均落在网格界面，理论使用相同的分段厚度。';
+ $('edges').innerHTML=x.diag.map(a=>'<tr>'+cells([a.GHz,a.TM_dB,a.D2_full_dB,a.D3_full_dB,a.D2_minus_TM_dB,a.D3_minus_TM_dB,a.D2_window_dB,a.D3_window_dB].map(v=>f(v)))+'</tr>').join('');
+ $('moreRows').innerHTML=x.p.map((a,i)=>'<tr data-i="'+i+'">'+cells([f(a.GHz,3),...[a.TM_dB,a.D2_dB,a.D3_dB,a.D2_minus_TM_dB,a.D3_minus_TM_dB,a.D2_minus_TM_deg,a.D3_minus_TM_deg].map(v=>f(v)),a.valid?'是':'否'])+'</tr>').join('');
+ draw();
+}
+$('overview').onclick=e=>{let r=e.target.closest('tr');if(r)choose(+r.dataset.i)};
+$('moreRows').onclick=e=>{let r=e.target.closest('tr');if(r){point(+r.dataset.i);svg.scrollIntoView({block:'center'})}};
+pick.onchange=()=>choose(+pick.value);sl.oninput=()=>point(+sl.value);
+$('amplitude').onclick=()=>{mode=0;draw()};$('phase').onclick=()=>{mode=1;draw()};
+$('max2').onclick=()=>peak(3);$('max3').onclick=()=>peak(4);
+svg.addEventListener('pointermove',e=>{let b=svg.getBoundingClientRect(),x=(e.clientX-b.left)*1090/b.width;point(Math.round((x-76)*110/990/L[iModel].p[0].GHz)-1)});
+choose(L.indexOf(worst));peak(4);
+</script></html>

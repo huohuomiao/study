@@ -1,0 +1,78 @@
+{
+  "inputs": {
+    "model_plasma/8/Model_ne.txt": {
+      "source": "D:\\work\\twoup\\11TETM\\03feijunyun\\CudaRuntime1\\model_plasma\\8\\Model_ne.txt",
+      "size": 2836173704,
+      "mtime": "2026-06-14T20:54:29.249713",
+      "path": "model_plasma/8/Model_ne.txt",
+      "sha256": "b5944e949392f7c89ab141778c8d0e0b1257dd4011d5e87cd1a257ac2e569255",
+      "verified_archive": true
+    },
+    "model_plasma/8/Model_ve.txt": {
+      "source": "D:\\work\\twoup\\11TETM\\03feijunyun\\CudaRuntime1\\model_plasma\\8\\Model_ve.txt",
+      "size": 2836173704,
+      "mtime": "2026-06-14T20:55:40.356881",
+      "path": "model_plasma/8/Model_ve.txt",
+      "sha256": "aef4652561bfb25a3faad1af008877d19db534654011181b7c698ba88d5c667f",
+      "verified_archive": true
+    },
+    "model_plasma/8/Model_obj.txt": {
+      "source": "D:\\work\\twoup\\11TETM\\03feijunyun\\CudaRuntime1\\model_plasma\\8\\Model_obj.txt",
+      "size": 2836173704,
+      "mtime": "2026-06-14T20:56:47.139092",
+      "path": "model_plasma/8/Model_obj.txt",
+      "sha256": "093c770954bd3be8907e96b605cada45a3aeb45cd82ea376fa615ef5dd1aa059",
+      "verified_archive": true
+    },
+    "model_plasma/8/Model_ne.bin": {
+      "source": "D:\\work\\twoup\\11TETM\\03feijunyun\\CudaRuntime1\\model_plasma\\8\\Model_ne.bin",
+      "size": 1745337672,
+      "mtime": "2026-06-18T13:33:02.200228",
+      "path": "model_plasma/8/Model_ne.bin",
+      "sha256": "f8ab06b3fc007727604b2ba8d44ce2478703901b1526a45efcf73ab1be954365",
+      "xyz": [
+        602,
+        602,
+        602
+      ],
+      "min": 0.01,
+      "max": 3e+19,
+      "verified_archive": true
+    },
+    "model_plasma/8/Model_ve.bin": {
+      "source": "D:\\work\\twoup\\11TETM\\03feijunyun\\CudaRuntime1\\model_plasma\\8\\Model_ve.bin",
+      "size": 1745337672,
+      "mtime": "2026-06-18T13:33:20.930291",
+      "path": "model_plasma/8/Model_ve.bin",
+      "sha256": "ab944d5b52d8d6975e985b811172b15cdde0c4a08e9e909c46049986f4f21311",
+      "xyz": [
+        602,
+        602,
+        602
+      ],
+      "min": 0.01,
+      "max": 12566370000.0,
+      "verified_archive": true
+    },
+    "model_plasma/8/Model_obj.bin": {
+      "source": "D:\\work\\twoup\\11TETM\\03feijunyun\\CudaRuntime1\\model_plasma\\8\\Model_obj.bin",
+      "size": 1745337672,
+      "mtime": "2026-06-18T13:33:51.714492",
+      "path": "model_plasma/8/Model_obj.bin",
+      "sha256": "d13af25190bfeb171b680ce957cc80d88ed1974795b8d05f4f077b146e58b20d",
+      "xyz": [
+        602,
+        602,
+        602
+      ],
+      "min": 1.0,
+      "max": 4.0,
+      "plasma_points": 109082702,
+      "mask_mismatches": 0,
+      "total_material_points": 218167208,
+      "verified_archive": true
+    }
+  },
+  "archive_size": 36540161,
+  "archive_sha256": "58a3157fdfc81ca0efdab2f3684a6bcd2864da4e628d65b33388f7b907938f90"
+}

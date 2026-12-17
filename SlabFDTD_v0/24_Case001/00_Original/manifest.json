@@ -1,0 +1,62 @@
+[
+  {
+    "original": "D:\\work\\twoup\\11TETM\\03feijunyun\\CudaRuntime1\\kernel.cu",
+    "copy": "00_Original/CUDA/kernel.cu",
+    "sha256": "779f84b55fce27460e9679d947876ade59b2ef89a62bdca1a8632272bf5e682d"
+  },
+  {
+    "original": "D:\\work\\twoup\\11TETM\\03feijunyun\\CudaRuntime1\\func_set.cuh",
+    "copy": "00_Original/CUDA/func_set.cuh",
+    "sha256": "06b9f92bc34854e6821aaf88602238b4fd42a6c890c1d33a2175b392f3a49043"
+  },
+  {
+    "original": "D:\\work\\twoup\\11TETM\\03feijunyun\\CudaRuntime1\\CudaRuntime1.vcxproj",
+    "copy": "00_Original/CUDA/CudaRuntime1.vcxproj",
+    "sha256": "2eb1d74b3c80e7805db34185c179f9532331915d73c1617c6f7ce3e615d5524c"
+  },
+  {
+    "original": "D:\\work3\\TF23D_20261214\\04_Experiments\\E03_3layer45\\transmission_fuction_test.m",
+    "copy": "00_Original/MATLAB/transmission_fuction_test.m",
+    "sha256": "454478d286444a576c9e5d65b5c313adfdd4925b12c6205d4e1e468f1e1c2775"
+  },
+  {
+    "original": "D:\\work3\\TF23D_20261214\\04_Experiments\\E03_3layer45\\analyze_3d_layered_transmission.m",
+    "copy": "00_Original/MATLAB/analyze_3d_layered_transmission.m",
+    "sha256": "349aea2471fdf007ff6f3e5d767d1baf4f2f58a6e511226fb16676b9771537b6"
+  },
+  {
+    "original": "D:\\work3\\TF23D_20261214\\04_Experiments\\E03_3layer45\\三维0度极化_透射系数结果.csv",
+    "copy": "00_Original/MATLAB/三维0度极化_透射系数结果.csv",
+    "sha256": "e54d6e945ed5ec07211031c2dae3e21fa25d1f6485c68982333e601e00f4c980"
+  },
+  {
+    "original": "D:\\work3\\TF23D_20261214\\04_Experiments\\E03_3layer45\\三维0度极化_透射系数分析摘要.txt",
+    "copy": "00_Original/MATLAB/三维0度极化_透射系数分析摘要.txt",
+    "sha256": "0b1793e19eb8bef884bb6e900c8d9ee5ec6e532fedcb32dabf8e51a4f882d9ed"
+  },
+  {
+    "original": "D:\\work3\\TF23D_20261214\\04_Experiments\\E03_3layer45\\probe_data 无等离子体.txt",
+    "copy": "00_Original/MATLAB/probe_data 无等离子体.txt",
+    "sha256": "b3bd041a357a160dbd8b6ac3a3bb1b9b655f8356248504d08b0e9a5fb5e12eb7"
+  },
+  {
+    "original": "D:\\work3\\TF23D_20261214\\04_Experiments\\E03_3layer45\\probe_data等离子体(1).txt",
+    "copy": "00_Original/MATLAB/probe_data等离子体(1).txt",
+    "sha256": "312807c2f9497d0207c46483df2f2e6837eb0c46103396f1f7c1deabf7c84ee5"
+  },
+  {
+    "original": "D:\\work3\\TF23D_20261214\\04_Experiments\\E03_3layer45\\plmsa.mat",
+    "copy": "00_Original/MATLAB/plmsa.mat",
+    "sha256": "b981ef969ee777e79ceb591cc59a7bc7d41548a3b75872bd3a8609a813fdc62b"
+  },
+  {
+    "original": "D:\\work3\\TF23D_20261214\\04_Experiments\\E03_3layer45\\v.mat",
+    "copy": "00_Original/MATLAB/v.mat",
+    "sha256": "8ad0b5973df77fc7f9fd7101c737002930a8057ee2e69bd9d712316d85d4ba94"
+  },
+  {
+    "original": "D:\\work3\\TF23D_20261214\\04_Experiments\\E03_3layer45\\distribution_gaussian.m",
+    "copy": "00_Original/MATLAB/distribution_gaussian.m",
+    "sha256": "e29e0c7b183e1cca643568a7050e2fc6b3b640b01872614451cd9d7f6272136c"
+  }
+]

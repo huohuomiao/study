@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>等离子体透射系数 · 观测时长与理论误差</title>
+<style>
+:root{--ink:#162f49;--mid:#526578;--rule:#dbe3eb;--t:#09685c;--b:#1f4a91;--o:#b54117}
+*{box-sizing:border-box}body{margin:0;background:#f5f7f9;color:var(--ink);font:15px/1.55 "Microsoft YaHei","Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1180px;margin:0 auto 64px;padding:24px}
+header{padding:4px 0 16px}.kicker{color:var(--t);font-weight:700;letter-spacing:.05em}h1{font-size:31px;line-height:1.2;margin:9px 0 12px}h2{font-size:20px;margin:0 0 6px}p{margin:5px 0;color:var(--mid)}
+.card{background:white;border:1px solid var(--rule);border-radius:10px;margin-bottom:16px;padding:17px 21px}
+.row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.split{justify-content:space-between}
+form{margin:0 0 13px}label{color:var(--mid);font-size:14px}
+select,button{background:#fff;font:inherit;border:1px solid #bccbda;border-radius:6px;padding:6px 10px;color:var(--ink);cursor:pointer}
+button:hover,select:hover,button:focus-visible{border-color:var(--t);color:var(--t)}button{font-size:14px}
+table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right}th{font-weight:500;color:var(--mid);background:#f3f6fa}
+th,td{padding:6px 10px;border-bottom:1px solid #e5ebf0}td:first-child,th:first-child{text-align:left}
+tbody tr:last-child td{border-bottom:0}#body tr{cursor:pointer}#body tr:hover{background:#f1f6fa}#body tr.active{background:#e3f3f1;font-weight:700}.scroll{overflow-x:auto}
+.down{color:var(--t)}.up{color:var(--o)}.strong{font-weight:700}
+#notice{font-size:14px;padding:0 0 14px}#answer{font-size:16px;font-weight:600;color:var(--ink);margin:8px 0}
+#plot{width:100%;display:block;min-height:180px;cursor:crosshair}#slider{width:100%;accent-color:var(--t);margin:6px 0 10px}
+select{margin-left:4px}a{color:var(--b);text-underline-offset:4px;margin-right:16px;line-height:2.1}
+#legend{font-weight:600;margin:8px 0}#read{font-size:17px;font-weight:700}.sub{font-size:13px}details{margin-top:9px}
+summary{cursor:pointer;font-weight:700}#curveTitle{margin:0}em{font-style:normal;font-weight:600}
+@media(max-width:650px){main{padding:13px}h1{font-size:24px}.card{padding:13px}th,td{padding:6px}.row{gap:9px}#plot{min-width:670px}}
+</style></head>
+<body><main>
+<header><div class="kicker" id="tag"></div><h1>延长观测时间，透射系数离理论更近吗？</h1>
+<p id="time"></p></header>
+<section class="card">
+<div class="row split"><h2>各模型相对 TM 理论的均方根误差</h2>
+<form class="row" onsubmit="return false">
+<label>取点<select id="grid"><option value="common" id="fixed">共同频点</option><option value="dense">50 MHz 间隔取样</option></select></label>
+<label>频段<select id="band"><option>全部</option><option>10 GHz 以下</option><option>10–30 GHz</option><option>30–60 GHz</option><option>60–90 GHz</option><option>90–110 GHz</option><option>30 GHz 以上</option></select></label>
+<label>指标<select id="unit"><option value="dB">幅度 / dB</option><option value="deg">相位 / °</option></select></label>
+</form></div>
+<p id="notice"></p>
+<div class="scroll"><table><thead id="heads"></thead><tbody id="body"></tbody></table></div>
+<p id="answer"></p>
+<p class="sub">首末降幅为正表示误差减小。逐次改善按每个频点的绝对误差连续两次下降计数。末两窗差给出两次计算结果之间的均方根差。点选表格行查看频谱。</p>
+</section>
+<section class="card"><div class="row split"><h2 id="curveTitle"></h2><div class="row">
+<label>模型<select id="model"><option>均匀</option><option>三层</option><option>十层</option><option>连续</option></select></label>
+<label>场<select id="dim"><option>二维</option><option selected>三维</option></select></label>
+<select id="kind" aria-label="曲线"><option>带符号误差</option><option>透射系数</option></select></div></div>
+<div id="legend" class="row"></div>
+<div class="scroll"><svg id="plot" viewBox="0 0 1040 265" aria-label="三段时窗的频率曲线"></svg></div>
+<input id="slider" type="range" min="0" value="0" step="1" aria-label="选择频率">
+<div class="row split"><div id="read"></div>
+<div class="row"><button id="first">频段起点</button><button id="peak">最长时窗偏差最大</button><button id="jump">末两窗变化最大</button></div></div>
+<div class="scroll"><table style="margin-top:12px"><thead id="phead"></thead><tbody id="pbody"></tbody></table></div>
+<p class="sub">曲线可点击，滑块支持方向键。相位及相位差取主值。透射系数相位跨越 ±180° 时曲线断开。</p>
+</section>
+<section class="card"><h2>数据与方法</h2>
+<p>每个模型一次完整计算。二维和三维各自使用透射侧 B 点，按相同长度的介质谱除以真空谱。入射侧 A 保留作诊断。各个窗口同时从第 1 步开始。全频段统计等权，分段取左闭右开区间并包含 110 GHz 终点。</p>
+<p>固定时间步长约 4.735 fs。网格、源、探针和各模型材料参数保持不变。连续密度 CUDA 取 150 格区间平均，理论参考采用 4800 层。更长的时窗可以减少尾波截断，空间与边界误差仍可能保留。</p>
+<div id="links"></div>
+<details><summary>查看图表及导出文件</summary><div id="art"></div></details>
+</section>
+</main>
+<script>
+const DATA=__EMBED__;
+const $=id=>document.getElementById(id), ns=DATA.steps.map(v=>v/1e4+' 万步');
+const names=['均匀','三层','十层','连续'], colors=['#be431a','#08776e','#254e9b','#39475b'];
+let rows=[], ids=[], active, wave, axis, sel=0, lastFreq=0;
+const fixed=(x,n=5)=>Number(x).toFixed(n), rms=x=>Math.sqrt(x.reduce((s,a)=>s+a*a,0)/x.length), delta=(y,x)=>$('unit').value==='deg'?((y-x+540)%360)-180:y-x;
+const diff=(a,b)=>a.map((x,i)=>delta(x,b[i])), maxAt=v=>v.reduce((k,x,i)=>Math.abs(x)>Math.abs(v[k])?i:k,0);
+const arrfmt=a=>a.map(x=>fixed(x,6));
+const row=(xs,tag='td')=>'<tr>'+xs.map(x=>'<'+tag+'>'+x+'</'+tag+'>').join('')+'</tr>';
+const metric=()=>$('unit').value==='deg'?'°':'dB';
+$('tag').textContent=(DATA.name==='replay'?'旧记录软件回放 · ':'')+DATA.name+'   /   45° TM   /   RTX 3070';
+$('time').textContent=ns.join('、')+' 对应 '+DATA.duration.map(v=>fixed(v,4)).join('、')+' ns。原生 FFT 间隔依次为 '+DATA.spacing.map(v=>fixed(v,3)).join('、')+' GHz。';
+$('fixed').textContent=DATA.common.f.length+' 个共同频点';
+function render(){
+  let grid=$('grid').value,band=$('band').selectedIndex,u=$('unit').value;
+  wave=DATA[grid];
+  let [low,hi]=[[.05,110],[.05,10],[10,30],[30,60],[60,90],[90,110],[30,110]][band];
+  ids=wave.f.map((v,i)=>i).filter(i=>wave.f[i]>=low&&(wave.f[i]<hi||(hi===110&&wave.f[i]<=hi)));
+  axis=ids.map(i=>wave.f[i]);
+  $('notice').textContent=fixed(axis[0],3)+' – '+fixed(axis.at(-1),3)+' GHz，共 '+ids.length+' 点。'+
+     (grid==='common'?'三段记录共用这些原生 FFT 频点，直接按相同频率比较。':'补零后从同一记录加密取样，不能增加记录时长或独立频率分辨率。');
+  $('heads').innerHTML=row(['模型','维度',...ns.map(t=>t+' ('+metric()+')'),'首末降幅','逐次改善','末两窗差 ('+metric()+')'],'th');
+  rows=[];$('body').innerHTML='';
+  for (let m=0;m<4;m++)for(let d=0;d<2;d++){
+    let y=wave[DATA.keys[m]][u],t=ids.map(i=>y[0][i]),q=[0,1,2].map(j=>ids.map(i=>y[1+3*d+j][i]));
+    let e=q.map(s=>diff(s,t)),v=e.map(rms),gap=diff(q[2],q[1]),up=(1-v[2]/v[0])*100;
+    let count=e[0].filter((x,i)=>Math.abs(x)>Math.abs(e[1][i])&&Math.abs(e[1][i])>Math.abs(e[2][i])).length;
+    let ix=rows.length;rows.push({m,d,t,q,e,v,gap});
+    $('body').insertAdjacentHTML('beforeend',row([names[m],d?'三维':'二维',...arrfmt(v),
+      '<span class="'+(up>=0?'down':'up')+'">'+fixed(up,2)+'%</span>',count+' / '+ids.length,fixed(rms(gap),6)]));
+    $('body').lastChild.onclick=()=>{$('model').selectedIndex=m;$('dim').selectedIndex=d;choose(true)};
+  }
+  let falls=rows.filter(r=>r.v[2]<r.v[0]).length,strict=rows.filter(r=>r.v[0]>r.v[1]&&r.v[1]>r.v[2]).length;
+  $('answer').textContent='在当前频段，8 组中有 '+falls+' 组的末次误差小于首次，'+strict+' 组连续两次减小。';
+  choose(true);
+}
+function choose(peak){
+  let m=$('model').selectedIndex,d=$('dim').selectedIndex,ix=2*m+d;active=rows[ix];
+  Array.from($('body').children).forEach((tr,i)=>tr.className=(i===ix?'active':''));
+  let raw=$('kind').selectedIndex===1;
+  $('curveTitle').textContent=names[m]+' · '+(d?'三维':'二维')+' '+(raw?'透射系数':'相对理论的偏差')+' ('+metric()+')';
+  $('legend').innerHTML=(raw?[...ns,'TM 理论']:ns).map((t,i)=>'<span style="color:'+colors[i]+'">'+['┅','┄','━','─'][i]+' '+t+'</span>').join('');
+  $('slider').max=axis.length-1;
+  let data=raw?[...active.q,active.t]:active.e;
+  let mi=Math.min(...data.flat()),ma=Math.max(...data.flat());
+  if(!raw){mi=Math.min(0,mi);ma=Math.max(0,ma)}
+  let pad=Math.max(1e-7,(ma-mi)*.09);mi-=pad;ma+=pad;
+  let W=932, L=85, H=206,T=17;
+  let X=i=>L+W*(axis.length<2?.5:(axis[i]-axis[0])/(axis.at(-1)-axis[0])),Y=v=>T+H*(ma-v)/(ma-mi);
+  let svg='',str=(x,y,msg,anchor='middle')=>'<text x="'+x+'" y="'+y+'" fill="#526578" font-size="13" text-anchor="'+anchor+'">'+msg+'</text>';
+  for(let i=0;i<5;i++){
+    let v=mi+(ma-mi)*i/4,y=Y(v);svg+='<path stroke="#dfe7ef" d="M'+L+' '+y+'h'+W+'"/>'+str(L-9,y+4,fixed(v,Math.max(2,2-Math.floor(Math.log10(ma-mi)))),'end');
+  }
+  if(mi<0&&ma>0)svg+='<path stroke="#8992a0" stroke-dasharray="3,4" d="M'+L+' '+Y(0)+'h'+W+'"/>';
+  const n=Math.min(9,axis.length);
+  for(let j=0;j<n;j++){let i=Math.round(j*(axis.length-1)/Math.max(1,n-1));svg+=str(X(i),245,fixed(axis[i],3))}
+  svg+=str(552,263,'频率 (GHz)');
+  let order=raw?[3,0,1,2]:[0,1,2];
+  for(let j of order){
+    let a=data[j],d=a.map((v,i)=>(!i||(raw&&metric()==='°'&&Math.abs(v-a[i-1])>180)?'M':'L')+fixed(X(i),2)+' '+fixed(Y(v),2)).join('');
+    svg+='<path d="'+d+'" stroke="'+colors[j]+'" fill="none" stroke-width="'+[2.4,2.1,1.7,3][j]+'" stroke-dasharray="'+['9,5','4,4','none','none'][j]+'"/>';
+    if(axis.length<=60)svg+=a.map((v,i)=>'<circle cx="'+X(i)+'" cy="'+Y(v)+'" r="'+(3-j*.4)+'" fill="'+colors[j]+'"/>').join('');
+  }
+  $('plot').innerHTML=svg+'<path id="cursor" stroke="#576375" stroke-width="1.2" stroke-dasharray="4,3"/>';
+  $('plot').onclick=ev=>{
+    const pos=new DOMPoint(ev.clientX,ev.clientY).matrixTransform($('plot').getScreenCTM().inverse());
+    read(Math.max(0,Math.min(axis.length-1,Math.round((pos.x-L)/W*(axis.length-1)))));
+  };
+  $('phead').innerHTML=row(['时窗','TM 理论 ('+metric()+')','仿真 ('+metric()+')','仿真减理论','与前一时窗之差'],'th');
+  $('links').innerHTML=[['summary.csv','共同频点汇总'],['native_summary.csv','各自原生频点汇总'],['dense_summary.csv','加密取样汇总'],['trends.csv','改善点数'],['changes.csv','时窗变化'],['endpoints.csv','两端频率'],[DATA.keys[m]+'/'+$('grid').value+'.csv',names[m]+'逐频表'],['all_windows.mat','MAT 数据']].map(([f,t])=>'<a href="'+f+'">'+t+'</a>').join('');
+  read(peak?maxAt(active.e[2]):sel);
+}
+function read(i){
+  sel=i;$('slider').value=i;lastFreq=axis[i];
+  $('read').textContent=fixed(lastFreq,3)+' GHz';
+  $('cursor').setAttribute('d','M'+(85+932*(axis.length<2?.5:i/(axis.length-1)))+' 16v207');
+  $('pbody').innerHTML=ns.map((n,j)=>row([n,fixed(active.t[i],6),fixed(active.q[j][i],6),fixed(active.e[j][i],6),j?fixed(delta(active.q[j][i],active.q[j-1][i]),6):'—'])).join('');
+}
+for (const k of ['grid','band','unit'])$(k).onchange=render;
+for (const k of ['model','dim'])$(k).onchange=()=>choose(true);
+$('kind').onchange=()=>choose(false);
+$('slider').oninput=()=>read(+$('slider').value);$('first').onclick=()=>read(0);$('peak').onclick=()=>read(maxAt(active.e[2]));$('jump').onclick=()=>read(maxAt(active.gap));
+$('art').innerHTML=[['rmse','共同频点误差'],['rmse_dense','补零取样误差'],['error_dB','幅度偏差'],['error_deg','相位偏差'],['transmission_last','最长时窗透射幅度']].map(([f,t])=>'<div><a href="'+f+'.png">'+t+' PNG</a><a href="'+f+'.fig">可编辑 FIG</a></div>').join('');
+render();
+</script></body></html>
